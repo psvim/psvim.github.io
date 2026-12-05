@@ -1,0 +1,37 @@
+# Vineet Pratap Singh (psvim)
+
+> Security researcher — pentesting, CTFs, and vulnerability research, with a particular focus on life sciences (patient data and pharmaceutical research data). B.Pharm student at AKTU Lucknow, developer and security maintainer of DRXStore.
+
+psv.im is a single-page site; its sections (Ask, Facts, Work, Skills, Education, Badges, Reach) are all on https://psv.im/ and are summarised below.
+
+## Work
+
+- DRXStore: open-source pharmacy management system (PHP + MySQL, self-hosted) holding patient and prescription data. Vineet is its developer and security maintainer; he has published GitHub Security Advisories there. https://github.com/psvim/drxstore
+- TryHackMe: Top 1%, CTFs across web, OSINT, forensics and cryptography. https://tryhackme.com/p/psvim
+- PharmI: drug-solubility prediction model written in Python; 1st place, AI Innovation track, ICS-22.
+- Research poster (IPGA 37th Annual Conference, 2025): computational screening of black seed compounds against cancer targets, co-authored with a senior researcher and faculty guide.
+- CTF writeups and security posts: https://bl.psv.im
+
+## Skills
+
+- Python and Bash written by hand; PHP and Go written with AI assistance.
+- Pentesting toolkit: Burp Suite, Nmap, Wireshark, Metasploit.
+
+## Education
+
+- B.Pharm, Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow (2024–2028).
+
+## Contact
+
+- GitHub: https://github.com/psvim
+- LinkedIn: https://linkedin.com/in/psvim
+- Email: vops@tuta.io
+
+## Technical
+
+- [Homepage](https://psv.im/)
+- [Sitemap](https://psv.im/sitemap.xml)
+- [robots.txt](https://psv.im/robots.txt)
+- [Agentic resource catalog](https://psv.im/.well-known/ai-catalog.json)
+- [Privacy policy](https://psv.im/privacy.html)
+- [security.txt](https://psv.im/.well-known/security.txt)

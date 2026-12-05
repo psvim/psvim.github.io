@@ -1,0 +1,1179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+
+<script type="text/javascript">
+(function(l) {
+  if (l.search[1] === '/') {
+    var decoded = l.search.slice(1).split('&').map(function(s) {
+      return s.replace(/~and~/g, '&');
+    }).join('?');
+    window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+  }
+}(window.location));
+</script>
+
+<title>Vineet Pratap Singh (psvim) — Security Researcher</title>
+<meta name="description" content="Vineet Pratap Singh (psvim): security researcher — pentesting, CTFs, and vulnerability research focused on life sciences data security. B.Pharm, AKTU Lucknow.">
+<meta name="author" content="Vineet Pratap Singh">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="application-name" content="Vineet Pratap Singh">
+<meta name="apple-mobile-web-app-title" content="Vineet Pratap Singh">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' https://*.psv.im data:; connect-src 'self' https://*.psv.im https://api.github.com https://api.ip.sb https://*.cloudflareinsights.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+
+<link rel="manifest" href="/site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="canonical" href="https://psv.im/">
+<link rel="alternate" type="application/xml" href="https://psv.im/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/markdown" href="https://psv.im/llms.txt" title="Markdown summary for AI assistants">
+<link rel="alternate" type="application/json" href="https://psv.im/.well-known/ai-catalog.json" title="Agentic resource catalog">
+<link rel="ard" href="/.well-known/ard.json" type="application/json">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://psv.im/">
+<meta property="og:title" content="Vineet Pratap Singh (psvim) — Security Researcher">
+<meta property="og:description" content="Vineet Pratap Singh (psvim): security researcher — pentesting, CTFs, and vulnerability research focused on life sciences data security. B.Pharm, AKTU Lucknow.">
+<meta property="og:image" content="https://psv.im/og-image.png?v=20261204">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Vineet Pratap Singh — security researcher">
+<meta property="og:site_name" content="psvim">
+<meta property="og:locale" content="en_IN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vineet Pratap Singh (psvim) — Security Researcher">
+<meta name="twitter:description" content="Vineet Pratap Singh (psvim): security researcher — pentesting, CTFs, and vulnerability research focused on life sciences data security. B.Pharm, AKTU Lucknow.">
+<meta name="twitter:image" content="https://psv.im/og-image.png?v=20261204">
+<meta name="twitter:image:alt" content="Vineet Pratap Singh — security researcher">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111110'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='800' fill='%23f2f2ef' letter-spacing='-0.3'%3Evp%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2ef" media="(prefers-color-scheme: light)">
+<meta name="msapplication-TileColor" content="#111110">
+
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#f4f4f8;color:#000}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+@media (prefers-color-scheme: dark) {
+  body{background:#0a0a09;color:#f2f2ef}
+}
+</style>
+<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/fonts.css"></noscript>
+<script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vps-theme')||'light')}catch(e){}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://psv.im/#person",
+  "name": "Vineet Pratap Singh",
+  "alternateName": "psvim",
+  "url": "https://psv.im/",
+  "image": "https://psv.im/og-image.png?v=20261204",
+  "jobTitle": "Security Researcher",
+  "worksFor": { "@type": "Organization", "name": "DRXStore (open source)", "url": "https://github.com/psvim/drxstore" },
+  "description": "Security researcher focused on pentesting, CTFs, and vulnerability research, with a particular emphasis on patient data and pharmaceutical research data security.",
+  "knowsAbout": ["Penetration Testing", "Vulnerability Research", "Patient Data Security", "Pharmaceutical Research Data Security", "CTF"],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+    "address": "Lucknow, India"
+  },
+  "sameAs": [
+    "https://github.com/psvim",
+    "https://linkedin.com/in/psvim",
+    "https://tryhackme.com/p/psvim",
+    "https://bl.psv.im"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "psvim — Vineet Pratap Singh",
+  "alternateName": "Vineet Pratap Singh",
+  "url": "https://psv.im/",
+  "description": "Personal site of Vineet Pratap Singh (psvim): security researcher focused on pentesting, CTFs, and vulnerability research in life sciences.",
+  "inLanguage": "en",
+  "publisher": { "@type": "Person", "name": "Vineet Pratap Singh" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://psv.im/#profile",
+  "url": "https://psv.im/",
+  "name": "Vineet Pratap Singh (psvim) — Security Researcher",
+  "inLanguage": "en",
+  "dateModified": "2026-12-04T00:00:00Z",
+  "mainEntity": { "@id": "https://psv.im/#person" }
+}
+</script>
+</head><body>
+<style>
+:root { --bg: #f4f4f8; --bg2: #ffffff; --surface: #ffffff; --border: #e0dfd8; --border2: #d0cfc8; --ink: #111110; --ink2: #2a2a28; --ink3: #62625c; --ink4: #6f6f69; --accent: #0f172a; --accent-fg: #ffffff; --chip-bg: #ffffff; --chip-border: #d8d7d0; --nav-h: 52px; --r: 999px; color-scheme: light }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #0a0a09; --bg2: #111110; --surface: #161614; --border: rgba(255,255,255,.11); --border2: rgba(255,255,255,.07); --ink: #f2f2ef; --ink2: #d8d8d4; --ink3: #9a9a92; --ink4: #82827c; --accent: #f2f2ef; --accent-fg: #0a0a09; --chip-bg: #1a1a18; --chip-border: rgba(255,255,255,.16); --accent-glow: rgba(255,255,255,.10); color-scheme: dark }
+}
+:root[data-theme="dark"] { --bg: #0a0a09; --bg2: #111110; --surface: #161614; --border: rgba(255,255,255,.11); --border2: rgba(255,255,255,.07); --ink: #f2f2ef; --ink2: #d8d8d4; --ink3: #9a9a92; --ink4: #82827c; --accent: #f2f2ef; --accent-fg: #0a0a09; --chip-bg: #1a1a18; --chip-border: rgba(255,255,255,.16); --accent-glow: rgba(255,255,255,.10); color-scheme: dark }
+[data-theme="dark"] .nav-cta, :root:not([data-theme="light"]) .nav-cta { background: var(--accent) !important; color: #0a0a09 !important; box-shadow: 0 0 18px var(--accent-glow, transparent) }
+[data-theme="dark"] .nav-logo-mark, :root:not([data-theme="light"]) .nav-logo-mark { background: var(--accent); color: #0a0a09; box-shadow: 0 0 12px var(--accent-glow, transparent) }
+[data-theme="dark"] .card, :root:not([data-theme="light"]) .card { border-color: rgba(255,255,255,.09); background: #111110 }
+[data-theme="dark"] .card:hover, :root:not([data-theme="light"]) .card:hover { border-color: rgba(255,255,255,.28); box-shadow: 0 0 20px rgba(255,255,255,.06) }
+[data-theme="dark"] .sk-accordion-btn:hover, :root:not([data-theme="light"]) .sk-accordion-btn:hover { border-color: rgba(255,255,255,.16) !important }
+[data-theme="dark"] .sk-accordion-btn.open, :root:not([data-theme="light"]) .sk-accordion-btn.open { border-color: rgba(255,255,255,.28) !important; background: rgba(255,255,255,.05) !important }
+[data-theme="dark"] .sk-accordion-icon, :root:not([data-theme="light"]) .sk-accordion-icon { color: var(--accent) }
+*,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; font-family: inherit }
+*:focus { outline: none }
+*:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.chat-box input:focus-visible, #cmdk-input:focus-visible, #info-panel:focus-visible { outline: none }
+.chat-box input:focus { border-color: var(--ink3); box-shadow: 0 0 0 3px rgba(99,102,241,.18) }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .chat-box input:focus { box-shadow: 0 0 0 3px rgba(255,255,255,.12) }
+}
+[data-theme="dark"] .chat-box input:focus { box-shadow: 0 0 0 3px rgba(255,255,255,.12) }
+html { scroll-behavior: smooth }
+body { font-family: "DM Sans", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; min-height: 100dvh; display: flex; flex-direction: column; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 200 }
+a { color: inherit; text-decoration: none }
+img { max-width: 100%; display: block }
+#nav { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; z-index: 100; height: var(--nav-h); background: var(--bg); border-bottom: 1px solid var(--border); display: flex; align-items: center; padding: 0 max(32px, env(safe-area-inset-left, 0px)); gap: 0 }
+.nav-logo { font-family: "DM Sans", system-ui, sans-serif; font-size: 15px; font-weight: 700; color: var(--ink); flex-shrink: 0; margin-right: auto; display: flex; align-items: center; gap: 8px }
+.nav-logo-mark { width: 28px; height: 28px; background: var(--ink); color: var(--accent-fg); border-radius: 9px; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 800; letter-spacing: -.01em }
+[data-theme="dark"] .nav-logo-mark { background: var(--ink); color: var(--bg) }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .nav-logo-mark { background: var(--ink); color: var(--bg) }
+}
+.nav-links { display: flex; align-items: center; gap: 2px; list-style: none }
+.nav-links a { display: block; padding: 6px 11px; font-size: 12.5px; font-weight: 400; color: var(--ink3); border-radius: 6px; transition: color .15s, background .15s; white-space: nowrap }
+.nav-links a:hover { color: var(--ink); background: var(--border) }
+.nav-links a.active { color: var(--ink); background: var(--border); font-weight: 500 }
+.nav-cta { margin-left: 12px; font-size: 12px; font-weight: 500; color: var(--accent-fg); background: var(--accent); border-radius: var(--r); padding: 7px 18px; transition: opacity .15s; white-space: nowrap; flex-shrink: 0; border: 1px solid transparent }
+.nav-cta:hover { opacity: .75 }
+.nav-theme-btn { margin-left: 8px; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border); border-radius: 12px; background: none; cursor: pointer; color: var(--ink3); transition: color .15s, border-color .15s, background .15s; flex-shrink: 0 }
+.nav-theme-btn:hover { color: var(--ink); border-color: var(--ink3) }
+.nav-theme-btn svg { width: 15px; height: 15px }
+.nav-ham { display: none; align-items: center; justify-content: center; width: 42px; height: 42px; background: none; border: none; cursor: pointer; margin-left: 6px; border-radius: 8px; transition: background .15s }
+.nav-ham:active { background: var(--border) }
+.nav-ham span { display: block; width: 20px; height: 1.5px; background: var(--ink); border-radius: 2px; transition: transform .2s, opacity .2s; margin: 3px 0 }
+.nav-ham.open span:nth-child(1) { transform: translateY(4.5px) rotate(45deg) }
+.nav-ham.open span:nth-child(2) { opacity: 0 }
+.nav-ham.open span:nth-child(3) { transform: translateY(-4.5px) rotate(-45deg) }
+#mob-menu { position: fixed; top: calc(env(safe-area-inset-top, 0px) + var(--nav-h)); inset-inline: 0; bottom: 0; z-index: 99; background: var(--bg); border-top: 1px solid var(--border); padding: 14px 18px max(24px, env(safe-area-inset-bottom, 0px)); transform: translateY(-10px); opacity: 0; pointer-events: none; transition: transform .25s cubic-bezier(.4,0,.2,1), opacity .25s; display: flex; flex-direction: column; gap: 2px; overflow-y: auto }
+#mob-menu.open { transform: translateY(0); opacity: 1; pointer-events: all }
+.mob-link { display: flex; align-items: center; gap: 14px; padding: 15px 10px; margin: 0 -10px; font-size: 16.5px; font-weight: 400; color: var(--ink2); border-radius: 10px; transition: color .15s, background .15s }
+.mob-link:hover, .mob-link:active { color: var(--ink); background: var(--surface) }
+.mob-link-num { font-size: 11px; font-weight: 600; color: var(--ink4); font-variant-numeric: tabular-nums; min-width: 18px; flex-shrink: 0 }
+.mob-link svg { width: 15px; height: 15px; color: var(--ink4); margin-left: auto; flex-shrink: 0; opacity: 0; transform: translateX(-3px); transition: opacity .15s, transform .15s }
+.mob-link:hover svg, .mob-link:active svg { opacity: 1; transform: translateX(0) }
+main { flex: 1; padding-top: calc(env(safe-area-inset-top, 0px) + var(--nav-h)) }
+#info-fab { position: fixed; right: max(32px, 5vw); bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + 57px); z-index: 95; width: 40px; height: 40px; padding: 0; border-radius: 50%; border: 1px solid var(--border2); background: var(--surface); color: var(--ink2); display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 4px 16px rgba(0,0,0,.12); transition: color .15s, border-color .15s, transform .15s, background .15s }
+#info-fab:hover { color: var(--ink); border-color: var(--ink3); transform: translateY(-1px) }
+#info-fab svg { width: 20px; height: 20px }
+#info-fab[aria-expanded="true"] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent) }
+#info-fab .fab-dot { position: absolute; top: 0; right: 0; width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--surface); display: none }
+#info-fab .fab-dot.ok { display: block; background: #22c55e }
+#info-fab .fab-dot.warn { display: block; background: #f59e0b }
+#info-fab .fab-dot.bad { display: block; background: #ef4444 }
+#info-panel { position: fixed; right: max(32px, 5vw); bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + 57px + 50px); width: min(380px, calc(100vw - 32px)); max-height: min(72dvh, 600px); overflow-y: auto; overscroll-behavior: contain; z-index: 96; background: var(--surface); color: var(--ink); border: 1px solid var(--border2); border-radius: 18px; box-shadow: 0 12px 40px rgba(0,0,0,.18); font-size: 12.5px; line-height: 1.5; outline: none; opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(8px) scale(.98); transform-origin: bottom right; transition: opacity .16s, transform .16s, visibility .16s }
+#info-panel.open { opacity: 1; visibility: visible; pointer-events: auto; transform: none }
+.ip-head { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: 8px; padding: 12px 14px; background: var(--surface); border-bottom: 1px solid var(--border) }
+.ip-title { font-size: 13px; font-weight: 700; color: var(--ink); flex: 1 }
+.ip-btn { width: 26px; height: 26px; padding: 0; border: 1px solid var(--border); border-radius: 10px; background: none; color: var(--ink3); display: flex; align-items: center; justify-content: center; cursor: pointer; transition: color .15s, border-color .15s }
+.ip-btn:hover { color: var(--ink); border-color: var(--ink3) }
+.ip-btn svg { width: 13px; height: 13px }
+.ip-btn.spin svg { animation: ipSpin .8s linear infinite }
+@keyframes ipSpin { to { transform: rotate(360deg) } }
+.ip-sec { padding: 0 14px; border-bottom: 1px solid var(--border) }
+.ip-sec[open] { padding-bottom: 8px }
+.ip-sec:last-of-type { border-bottom: none }
+.ip-h { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 8px; padding: 11px 0 8px; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink4); user-select: none; transition: color .15s }
+.ip-h::-webkit-details-marker { display: none }
+.ip-h::after { content: ""; width: 6px; height: 6px; margin: 0 2px 0 4px; flex-shrink: 0; border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: rotate(-45deg); transition: transform .15s }
+.ip-sec[open] > .ip-h::after { transform: rotate(45deg) }
+.ip-h:hover { color: var(--ink3) }
+.ip-meta { margin-left: auto; display: inline-flex; gap: 6px }
+.ip-copy { cursor: pointer }
+.ip-note { font-size: 11px; color: var(--ink4); padding: 4px 0 2px }
+.ip-row { display: flex; justify-content: space-between; gap: 14px; padding: 4px 0; border-bottom: 1px dashed var(--border) }
+.ip-row:last-child { border-bottom: none }
+.ip-k { color: var(--ink3); flex-shrink: 0 }
+.ip-v { color: var(--ink); text-align: right; min-width: 0; overflow-wrap: anywhere }
+.ip-v.mono, .ip-v .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px }
+.ip-v a { color: var(--ink); border-bottom: 1px solid var(--border2) }
+.ip-v a:hover { border-color: var(--ink3) }
+.ip-muted { color: var(--ink3); padding: 4px 0 }
+.ip-pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 9px; border-radius: 999px; font-size: 11px; font-weight: 600; border: 1px solid currentColor; text-transform: none; letter-spacing: 0 }
+.ip-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor }
+.ip-ok { color: #15803d; background: rgba(34,197,94,.10) }
+.ip-warn { color: #b45309; background: rgba(245,158,11,.12) }
+.ip-bad { color: #b91c1c; background: rgba(239,68,68,.10) }
+.ip-mute { color: var(--ink3); background: transparent }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .ip-ok { color: #4ade80 }
+  :root:not([data-theme="light"]) .ip-warn { color: #fbbf24 }
+  :root:not([data-theme="light"]) .ip-bad { color: #f87171 }
+  :root:not([data-theme="light"]) #info-panel { box-shadow: 0 12px 40px rgba(0,0,0,.55) }
+}
+[data-theme="dark"] .ip-ok { color: #4ade80 }
+[data-theme="dark"] .ip-warn { color: #fbbf24 }
+[data-theme="dark"] .ip-bad { color: #f87171 }
+[data-theme="dark"] #info-panel { box-shadow: 0 12px 40px rgba(0,0,0,.55) }
+.ip-foot { padding: 10px 14px 12px; font-size: 11px; color: var(--ink4); border-top: 1px solid var(--border) }
+@media (max-width: 540px) {
+  #info-fab { right: 16px; bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 72px) }
+  #info-panel { right: 16px; bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 72px + 56px) }
+}
+@media (prefers-reduced-motion: reduce) {
+  #info-panel, #info-fab { transition: none }
+  .ip-btn.spin svg { animation: none }
+}
+:root { --fab-size: 40px; --fab-bottom: calc(max(10px, env(safe-area-inset-bottom, 0px)) + 57px); --fab-right: max(32px, 5vw); --ip-top-gap: calc(env(safe-area-inset-top, 0px) + var(--nav-h) + 16px) }
+#info-fab { right: var(--fab-right); bottom: var(--fab-bottom); width: var(--fab-size); height: var(--fab-size) }
+#info-panel { right: var(--fab-right); bottom: calc(var(--fab-bottom) + var(--fab-size) + 10px); max-height: max(200px, min(640px, calc(100vh - var(--fab-bottom) - var(--fab-size) - 10px - var(--ip-top-gap)))); max-height: max(200px, min(640px, calc(100dvh - var(--fab-bottom) - var(--fab-size) - 10px - var(--ip-top-gap)))); overflow-x: hidden }
+@media (min-width: 1200px) {
+  #info-panel { width: 400px }
+}
+@media (max-width: 540px) {
+  :root { --fab-size: 46px; --fab-bottom: calc(max(16px, env(safe-area-inset-bottom, 0px)) + 72px); --fab-right: max(16px, env(safe-area-inset-right, 0px)) }
+  #info-panel { left: max(16px, env(safe-area-inset-left, 0px)); right: var(--fab-right); width: auto; border-radius: 18px; font-size: 13px }
+  .ip-head { padding: 12px 14px }
+  .ip-btn { width: 32px; height: 32px }
+  .ip-btn svg { width: 15px; height: 15px }
+  .ip-h { padding: 13px 0 10px }
+  .ip-row { padding: 5px 0 }
+}
+@media (max-width: 380px) {
+  .ip-row { flex-direction: column; gap: 1px }
+  .ip-v { text-align: left }
+}
+@media (pointer: coarse) {
+  .ip-btn { min-width: 32px; min-height: 32px }
+  .ip-h { padding-top: 13px; padding-bottom: 10px }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  :root { --fab-size: 38px; --ip-top-gap: calc(env(safe-area-inset-top, 0px) + var(--nav-h) + 8px) }
+}
+html { background: var(--bg) }
+html body { background: transparent }
+html::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(ellipse 60% 45% at 82% 6%, rgba(99,102,241,0.077) 0%, transparent 70%), radial-gradient(ellipse 50% 40% at 8% 38%, rgba(129,140,248,0.05) 0%, transparent 70%), radial-gradient(ellipse 55% 42% at 78% 72%, rgba(99,102,241,0.059) 0%, transparent 70%), radial-gradient(ellipse 50% 35% at 18% 100%, rgba(129,140,248,0.045) 0%, transparent 70%) }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"])::before { background: radial-gradient(ellipse 60% 45% at 82% 6%, rgba(255,255,255,0.036) 0%, transparent 70%), radial-gradient(ellipse 50% 40% at 8% 38%, rgba(255,255,255,0.023) 0%, transparent 70%), radial-gradient(ellipse 55% 42% at 78% 72%, rgba(255,255,255,0.025) 0%, transparent 70%), radial-gradient(ellipse 50% 35% at 18% 100%, rgba(255,255,255,0.02) 0%, transparent 70%) }
+}
+:root[data-theme="dark"]::before { background: radial-gradient(ellipse 60% 45% at 82% 6%, rgba(255,255,255,0.036) 0%, transparent 70%), radial-gradient(ellipse 50% 40% at 8% 38%, rgba(255,255,255,0.023) 0%, transparent 70%), radial-gradient(ellipse 55% 42% at 78% 72%, rgba(255,255,255,0.025) 0%, transparent 70%), radial-gradient(ellipse 50% 35% at 18% 100%, rgba(255,255,255,0.02) 0%, transparent 70%) }
+.hero-orb, .section-orb { display: none !important }
+#content-area { display: flex; flex-direction: column; flex: 1 }
+main { display: flex; flex-direction: column }
+main > #ask { flex: none; display: flex; flex-direction: column; align-items: center; height: calc(100vh - env(safe-area-inset-top, 0px) - var(--nav-h) - 44px); height: calc(100dvh - env(safe-area-inset-top, 0px) - var(--nav-h) - 44px); min-height: 320px }
+.hero-orb { min-height: 100% }
+main, #content-area { min-width: 0; max-width: 100% }
+main > #ask { min-width: 0; max-width: 100% }
+main > #ask > #hero { width: 100%; min-width: 0 }
+.chat-shell { min-width: 0 }
+@media (min-width: 601px) and (max-width: 900px) {
+  main > #ask { padding-left: 24px !important; padding-right: 24px !important }
+}
+@media (max-width: 600px) {
+  .chat-head { padding: 10px 12px }
+  .chat-box { padding: 0 10px 10px; gap: 8px }
+  .chat-box input { font-size: 16px }
+  .chat-send { width: 42px; height: 42px }
+  .chip { padding: 8px 14px; font-size: 13px; scroll-snap-align: start }
+  .chat-thread { padding: 14px 10px }
+  .msg { max-width: 96% }
+  .msg-bubble { font-size: 13.5px; padding: 11px 14px }
+}
+@media (max-width: 360px) {
+  .chip { font-size: 12.5px; padding: 8px 12px }
+}
+@media (max-height: 500px) and (orientation: landscape) {
+  main > #ask { min-height: 260px }
+  #hero { padding: 8px 0 }
+}
+.section-collapsible { padding-top: calc(env(safe-area-inset-top, 0px) + var(--nav-h) + 40px) !important }
+@media (max-width: 600px) {
+  .section-collapsible { padding-top: calc(env(safe-area-inset-top, 0px) + var(--nav-h) + 20px) !important; padding-bottom: 32px !important }
+}
+#hero { width: 100%; max-width: 760px; margin: 0 auto; padding: 16px 0 12px; flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; z-index: 1; align-self: stretch }
+.sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0 }
+.chat-shell { flex: 1; min-height: 0; width: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 24px; box-shadow: 0 2px 20px rgba(0,0,0,.07); display: flex; flex-direction: column; position: relative; overflow: hidden }
+.chat-head { flex-shrink: 0; display: flex; align-items: center; gap: 11px; padding: 12px 16px; border-bottom: 1px solid var(--border); background: var(--surface) }
+.chat-head-avatar { position: relative; flex-shrink: 0; width: 36px; height: 36px; border-radius: 12px; background: var(--ink); color: var(--accent-fg); display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; letter-spacing: -.02em }
+.chat-head-avatar .collab-dot { position: absolute; right: -3px; bottom: -3px; width: 10px; height: 10px; box-shadow: 0 0 0 2px var(--surface) }
+.chat-head-avatar .collab-dot::after { display: none }
+.chat-head-text { display: flex; flex-direction: column; min-width: 0; line-height: 1.25 }
+.chat-head-name { font-size: 14px; font-weight: 700; color: var(--ink) }
+.chat-head-status { font-size: 11.5px; color: var(--ink4) }
+.chat-thread { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 14px; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding: 20px 18px 14px; scroll-behavior: smooth }
+.msg { display: flex; gap: 9px; align-items: flex-end; max-width: 92%; animation: msgIn .22s ease-out }
+@keyframes msgIn { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: translateY(0) } }
+@media (prefers-reduced-motion: reduce) {
+  .msg { animation: none }
+  .chat-thread { scroll-behavior: auto }
+}
+.msg-user { flex-direction: row-reverse; align-self: flex-end }
+.msg-ai { align-self: flex-start }
+.msg-avatar { flex-shrink: 0; width: 26px; height: 26px; border-radius: 9px; background: var(--ink); color: var(--accent-fg); display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 800; letter-spacing: -.02em }
+.msg-bubble { font-size: 14px; line-height: 1.65; padding: 12px 16px; border-radius: 18px; text-align: left; max-width: 560px; min-width: 0; overflow-wrap: anywhere }
+.msg-user .msg-bubble { background: var(--ink); color: var(--accent-fg); border-bottom-right-radius: 4px }
+.msg-ai .msg-bubble { background: var(--chip-bg); color: var(--ink2); border: 1px solid var(--border); border-bottom-left-radius: 4px }
+.msg-ai .msg-bubble a { color: var(--ink); border-bottom: 1px solid var(--border2) }
+.msg-ai .msg-bubble a:hover { border-color: var(--ink) }
+.msg-ai .msg-bubble strong { color: var(--ink); font-weight: 600 }
+.ai-thinking { display: flex; align-items: center; gap: 4px; min-height: 18px }
+.ai-dots { display: flex; gap: 4px }
+.ai-dots span { width: 6px; height: 6px; border-radius: 50%; background: var(--ink3); animation: bounce .9s infinite ease-in-out both }
+.ai-dots span:nth-child(2) { animation-delay: .15s }
+.ai-dots span:nth-child(3) { animation-delay: .3s }
+@keyframes bounce { 0%,80%,100% { transform: scale(.7); opacity: .4 } 40% { transform: scale(1); opacity: 1 } }
+.ai-note { display: block; margin-bottom: 6px; font-size: 12px; color: var(--ink4) }
+.ai-note em { font-style: normal; font-weight: 600; color: var(--ink3) }
+.ai-dym { display: block; color: var(--ink2) }
+.ai-sugs { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--border); justify-content: flex-start }
+.ai-sugs-label { width: 100%; font-size: 10.5px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--ink4); text-align: left; margin-bottom: 2px }
+.ai-sug { padding: 7px 14px; background: var(--bg2); border: 1px solid var(--chip-border); border-radius: var(--r); font: inherit; font-size: 12.5px; line-height: 1.3; color: var(--ink3); cursor: pointer; text-align: left; transition: border-color .15s, color .15s, background .15s, transform .15s }
+.ai-sug:hover { border-color: var(--ink3); color: var(--ink); background: var(--surface); transform: translateY(-1px) }
+.ai-sug:active { transform: translateY(0) }
+.msg-chips { align-self: flex-start; display: flex; flex-wrap: wrap; gap: 8px; max-width: 92%; padding-left: 35px; animation: msgIn .3s ease-out .15s backwards }
+.msg-chips .chip { white-space: normal }
+.chat-dock { flex-shrink: 0; border-top: 1px solid var(--border); background: var(--surface); padding-top: 10px }
+.chat-box { width: 100%; padding: 0 14px 14px; display: flex; align-items: center; gap: 10px }
+.chat-box input { flex: 1; border: 1px solid var(--border); background: var(--bg); font-family: "DM Sans", system-ui, sans-serif; font-size: 15px; color: var(--ink); outline: none; padding: 12px 18px; min-width: 0; border-radius: var(--r); transition: border-color .15s, box-shadow .15s }
+.chat-box input::placeholder { color: var(--ink4) }
+.chat-send { width: 44px; height: 44px; flex-shrink: 0; background: var(--ink); color: var(--accent-fg); border: none; border-radius: 14px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity .15s, transform .1s }
+.chat-send:hover { opacity: .8 }
+.chat-send:active { transform: scale(.94) }
+.chat-send svg { width: 18px; height: 18px }
+.chip { padding: 8px 16px; background: var(--chip-bg); border: 1px solid var(--chip-border); border-radius: var(--r); font-size: 12.5px; color: var(--ink3); cursor: pointer; transition: border-color .15s, color .15s, background .15s, transform .15s; line-height: 1.3; text-align: left; flex-shrink: 0; white-space: nowrap; font-weight: 500 }
+.chip:hover { border-color: var(--ink3); color: var(--ink); background: var(--bg2); transform: translateY(-1px) }
+.chip:active { transform: translateY(0) }
+#preloader { position: fixed; inset: 0; z-index: 999; background: var(--bg); display: flex; align-items: center; justify-content: center; transition: opacity .7s ease, visibility .7s ease }
+#preloader.hide { opacity: 0; visibility: hidden; pointer-events: none }
+.pl-inner { display: flex; flex-direction: column; align-items: center; gap: 22px; transition: transform .6s ease }
+#preloader.hide .pl-inner { transform: scale(1.04); opacity: 0; transition: transform .7s ease, opacity .5s ease }
+.pl-logo { width: 60px; height: 60px; border-radius: 20px; background: var(--ink); color: var(--accent-fg); display: flex; align-items: center; justify-content: center; font-family: "DM Serif Display", serif; font-size: 22px; opacity: 0; transform: scale(.88); animation: plLogoIn 1s cubic-bezier(.22,.8,.24,1) .05s forwards }
+.pl-bar { position: relative; width: 72px; height: 2px; border-radius: 2px; background: var(--border2); overflow: hidden; opacity: 0; animation: plIn .8s ease .5s forwards }
+.pl-bar i { position: absolute; top: 0; left: 0; height: 100%; width: 40%; background: var(--ink); animation: plBar 1.3s cubic-bezier(.65,0,.35,1) infinite }
+@keyframes plIn { to { opacity: 1; transform: none } }
+@keyframes plLogoIn { 0% { opacity: 0; transform: scale(.88) } 100% { opacity: 1; transform: scale(1) } }
+@keyframes plBar { 0% { transform: translateX(-100%) } 100% { transform: translateX(250%) } }
+#nav-loader { position: fixed; top: 0; left: 0; height: 2px; width: 0%; background: var(--accent); z-index: 400; transition: width .18s ease-out, opacity .25s ease-out .1s; opacity: 0 }
+#nav-loader.active { opacity: 1; transition: width .25s ease-out }
+.section { max-width: 920px; margin: 0 auto; padding: 72px 0 }
+.section-label { font-size: 11px; font-weight: 600; letter-spacing: .10em; text-transform: uppercase; color: var(--ink4); margin-bottom: 10px }
+.section-title { font-family: "DM Serif Display", serif; font-size: clamp(28px, 5vw, 44px); font-weight: 400; line-height: 1.0; color: var(--ink); margin-bottom: 14px; text-wrap: balance }
+.section-sub { font-size: 14px; color: var(--ink3); line-height: 1.65; max-width: 580px; margin-bottom: 48px }
+@media (max-width: 600px) {
+  .section-label { margin-bottom: 6px }
+  .section-title { margin-bottom: 8px }
+  .section-sub { font-size: 13px; margin-bottom: 20px; line-height: 1.55 }
+  .section { padding: 36px 0 }
+}
+.facts-table { width: 100%; border: 1px solid var(--border); border-radius: 18px; overflow: hidden; background: var(--surface); box-shadow: 0 1px 4px rgba(0,0,0,.04) }
+.fact-row { display: grid; grid-template-columns: 160px 1fr; gap: 24px; align-items: baseline; padding: 14px 20px; border-bottom: 1px solid var(--border); transition: background .15s }
+.fact-row:hover { background: var(--bg) }
+.fact-row:last-child { border-bottom: none }
+.fact-k { font-size: 11px; font-weight: 600; letter-spacing: .08em; color: var(--ink4); text-transform: uppercase }
+.fact-v { font-size: 13.5px; color: var(--ink2); font-weight: 500 }
+.fact-v a { border-bottom: 1px solid var(--border2) }
+.fact-v a:hover { color: var(--accent); border-color: var(--ink3) }
+@media (max-width: 500px) {
+  .fact-row { grid-template-columns: 1fr; gap: 2px; padding: 10px 16px }
+  .fact-v { font-size: 13px !important }
+  .fact-k { margin-bottom: 1px }
+}
+.card { padding: 20px; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); display: flex; flex-direction: column; gap: 10px; transition: border-color .2s }
+.card:hover { border-color: var(--border2) }
+.card-label { font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink4) }
+.card-title { font-size: 15px; font-weight: 700; color: var(--ink); line-height: 1.3 }
+.card-sub { font-size: 12px; color: var(--ink3) }
+.card-body { font-size: 13px; color: var(--ink3); line-height: 1.6; flex: 1 }
+.card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px }
+.tag { font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); color: var(--ink3) }
+.sk-tags { display: flex; flex-wrap: wrap; gap: 6px }
+.sk-tag { padding: 3px 9px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); font-size: 11px; font-weight: 500; color: var(--ink3) }
+@media (max-width: 900px) {
+  .nav-links { display: none }
+  .nav-ham { display: flex; flex-direction: column; align-items: center; justify-content: center }
+}
+@media (max-width: 600px) {
+  [style*="max(32px,5vw)"] { padding-left: max(16px, 4vw) !important; padding-right: max(16px, 4vw) !important }
+}
+@media (max-width: 600px) {
+  .card { padding: 14px; gap: 7px }
+  .cert-card { padding: 14px !important }
+  .facts-table .fact-row { padding: 10px 14px }
+  .sk-accordion-btn { padding: 13px 16px }
+  .sk-accordion-body { padding-bottom: 12px }
+}
+.facts-table { overflow-x: auto; -webkit-overflow-scrolling: touch }
+.fact-row { min-width: 320px }
+.section-title { overflow-wrap: break-word; word-break: break-word }
+@media (max-width: 600px) {
+  #work [style*="grid-template-columns:1fr 1fr"], #work [style*="grid-template-columns: 1fr 1fr"] { display: flex !important; flex-direction: column !important }
+}
+@media (max-width: 860px) {
+  #education [style*="repeat(3,1fr)"] { grid-template-columns: 1fr 1fr !important }
+}
+@media (max-width: 540px) {
+  #education [style*="repeat(3,1fr)"], #education [style*="repeat(2,1fr)"], #education [style*="1fr 1fr"] { grid-template-columns: 1fr !important }
+}
+@media (max-width: 540px) {
+  #badges [style*="repeat(2,1fr)"] { grid-template-columns: 1fr !important }
+}
+@media (max-width: 600px) {
+  #reach [style*="grid-template-columns:1fr 1fr"], #reach [style*="grid-template-columns: 1fr 1fr"] { display: flex !important; flex-direction: column !important }
+}
+@media (max-width: 400px) {
+  .nav-cta { display: none }
+}
+.section-orb { pointer-events: none; position: absolute; top: 0; bottom: 0; left: 50%; width: 100vw; transform: translateX(-50%); z-index: 0 }
+.section-collapsible { position: relative; overflow: visible }
+.section-collapsible > *:not(.section-orb) { position: relative; z-index: 1 }
+.section-collapsible.fade-in, main.fade-in { animation: sectionFade .28s ease-out }
+@keyframes sectionFade { from { opacity: 0; transform: translateY(6px) } to { opacity: 1; transform: translateY(0) } }
+.section-collapsible.fade-out, main.fade-out { animation: sectionFadeOut .14s ease-in forwards }
+@keyframes sectionFadeOut { from { opacity: 1 } to { opacity: 0 } }
+.ai-switch { display: inline-flex; align-items: center; gap: 5px; margin-top: 10px; font-size: 12px; font-weight: 600; color: var(--ink3); border-bottom: 1px solid var(--border2); cursor: pointer; background: none; border-left: none; border-right: none; border-top: none; padding: 0; font-family: inherit; transition: color .15s, border-color .15s }
+.ai-switch:hover { color: var(--ink); border-color: var(--ink3) }
+.ai-switch svg { width: 11px; height: 11px; flex-shrink: 0 }
+.sk-accordion { display: flex; flex-direction: column; border: 1px solid var(--border); border-radius: 18px; overflow: hidden }
+.sk-accordion-item { border-bottom: 1px solid var(--border) }
+.sk-accordion-item:last-child { border-bottom: none }
+.sk-accordion-btn { width: 100%; display: flex; align-items: center; gap: 12px; padding: 18px 22px; background: none; border: none; cursor: pointer; text-align: left; color: var(--ink); font-family: inherit; transition: background .15s }
+.sk-accordion-btn:hover { background: rgba(99,102,241,.04) }
+.sk-accordion-btn.open { background: rgba(99,102,241,.05) }
+[data-theme="dark"] .sk-accordion-btn.open, :root:not([data-theme="light"]) .sk-accordion-btn.open { background: rgba(255,255,255,.06) }
+.sk-accordion-icon { flex-shrink: 0; color: var(--ink3); display: flex }
+.sk-accordion-btn.open .sk-accordion-icon { color: var(--accent) }
+.sk-accordion-label { font-size: 13.5px; font-weight: 600; color: var(--ink); flex: 1 }
+.sk-accordion-count { font-size: 11px; font-weight: 600; color: var(--ink4); background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 1px 7px; flex-shrink: 0 }
+.sk-accordion-btn.open .sk-accordion-count { color: var(--accent); border-color: currentColor; background: transparent }
+.sk-accordion-chevron { flex-shrink: 0; color: var(--ink4); transition: transform .2s }
+.sk-accordion-btn.open .sk-accordion-chevron { transform: rotate(180deg); color: var(--accent) }
+.sk-accordion-body { padding: 10px 20px 18px 48px }
+.sk-accordion-desc { font-size: 13px; color: var(--ink3); line-height: 1.65; margin-bottom: 14px; max-width: 640px }
+.sk-tag-hi { border-color: var(--border2); color: var(--ink2); font-weight: 600 }
+[data-theme="dark"] .sk-tag-hi, :root:not([data-theme="light"]) .sk-tag-hi { border-color: rgba(255,255,255,.28); color: var(--accent) }
+@media (max-width: 600px) {
+  .sk-accordion-body { padding-left: 18px; padding-right: 16px }
+  .sk-accordion-btn { padding: 16px }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .section-orb { background: radial-gradient(ellipse 65% 50% at 82% 12%, rgba(255,255,255,0.032) 0%, rgba(255,255,255,0.011) 45%, transparent 72%), radial-gradient(ellipse 50% 40% at 12% 85%, rgba(255,255,255,0.02) 0%, transparent 65%) !important }
+  :root:not([data-theme="light"]) .hero-orb { background: radial-gradient(ellipse 70% 55% at 50% 38%, rgba(255,255,255,0.036) 0%, rgba(255,255,255,0.013) 42%, transparent 75%) !important }
+  :root:not([data-theme="light"]) .sk-accordion-btn:hover { background: rgba(255,255,255,.04) }
+  :root:not([data-theme="light"]) .cert-card:hover { border-color: var(--border) }
+}
+[data-theme="dark"] .section-orb { background: radial-gradient(ellipse 65% 50% at 82% 12%, rgba(255,255,255,0.032) 0%, rgba(255,255,255,0.011) 45%, transparent 72%), radial-gradient(ellipse 50% 40% at 12% 85%, rgba(255,255,255,0.02) 0%, transparent 65%) !important }
+[data-theme="dark"] .hero-orb { background: radial-gradient(ellipse 70% 55% at 50% 38%, rgba(255,255,255,0.036) 0%, rgba(255,255,255,0.013) 42%, transparent 75%) !important }
+[data-theme="dark"] .sk-accordion-btn:hover { background: rgba(255,255,255,.04) }
+.reach-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; align-items: start }
+.reach-intro { background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 16px; box-shadow: 0 1px 4px rgba(0,0,0,.04) }
+.reach-pill { display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; padding: 7px 14px; border: 1px solid var(--border); border-radius: var(--r); background: var(--bg); font-size: 12.5px; color: var(--ink2) }
+.reach-bio { font-size: 14.5px; color: var(--ink2); line-height: 1.7 }
+.reach-actions { display: flex; flex-wrap: wrap; gap: 8px }
+.ext-btn.primary { background: var(--accent); color: var(--accent-fg); border-color: transparent }
+.ext-btn.primary:hover { opacity: .78; color: var(--accent-fg) }
+.reach-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px }
+.reach-links { display: flex; flex-direction: column; gap: 10px }
+.reach-link { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); text-decoration: none; transition: border-color .15s, transform .15s, box-shadow .15s }
+.reach-link:hover { border-color: var(--border2); transform: translateY(-1px); box-shadow: 0 4px 16px rgba(0,0,0,.06) }
+.reach-link-icon { flex-shrink: 0; width: 38px; height: 38px; border-radius: 12px; background: var(--bg); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; color: var(--ink2) }
+.reach-link-icon svg { width: 18px; height: 18px }
+.reach-link-preferred .reach-link-icon { background: var(--accent); color: var(--accent-fg); border-color: transparent }
+.reach-link-meta { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px }
+.reach-link-k { font-size: 10.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--ink4); display: flex; align-items: center; gap: 7px }
+.reach-link-v { font-size: 14.5px; font-weight: 600; color: var(--ink); overflow-wrap: anywhere }
+.reach-link-go { flex-shrink: 0; width: 14px; height: 14px; color: var(--ink4); transition: color .15s, transform .15s }
+.reach-link:hover .reach-link-go { color: var(--ink); transform: translate(1px,-1px) }
+.reach-badge { font-size: 9.5px; font-weight: 700; letter-spacing: .04em; text-transform: none; padding: 1px 7px; border-radius: 20px; background: var(--accent); color: var(--accent-fg) }
+@media (max-width: 760px) {
+  .reach-grid { grid-template-columns: 1fr }
+}
+@media (max-width: 600px) {
+  .reach-intro { padding: 18px }
+  .reach-link { padding: 13px 14px; gap: 12px }
+}
+#ext-modal { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); opacity: 0; pointer-events: none; transition: opacity .2s }
+#ext-modal.open { opacity: 1; pointer-events: all }
+.ext-card { width: 100%; max-width: 420px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 24px; box-shadow: 0 8px 40px rgba(0,0,0,.18); display: flex; flex-direction: column; gap: 10px; transform: translateY(8px); transition: transform .2s }
+#ext-modal.open .ext-card { transform: translateY(0) }
+.ext-title { font-family: "DM Serif Display", serif; font-size: 26px; line-height: 1.1; color: var(--ink) }
+.ext-body { font-size: 13.5px; color: var(--ink3); line-height: 1.65 }
+.ext-url { font-size: 13px; font-weight: 600; color: var(--ink); word-break: break-all; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg) }
+.ext-actions { display: flex; gap: 8px; margin-top: 8px; justify-content: flex-end; flex-wrap: wrap }
+.ext-btn { font-family: inherit; font-size: 12.5px; font-weight: 500; padding: 8px 20px; border-radius: var(--r); cursor: pointer; border: 1px solid var(--chip-border); background: var(--chip-bg); color: var(--ink3); transition: opacity .15s, border-color .15s, color .15s }
+.ext-btn:hover { border-color: var(--ink3); color: var(--ink) }
+.ext-btn.primary { background: var(--accent); color: var(--accent-fg); border-color: transparent }
+.ext-btn.primary:hover { opacity: .75; color: var(--accent-fg) }
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none }
+input, textarea, [data-allow-copy], .msg-bubble, .msg-bubble * { -webkit-user-select: text; user-select: text }
+img, svg { -webkit-user-drag: none; user-drag: none }
+@media print {
+  body > * { display: none !important }
+  body::before { display: none !important }
+  body::after { content: "Printing is disabled. Visit https://psv.im"; display: block; padding: 40px; font: 16px sans-serif; color: #000 }
+}
+.nav-install { margin-left: 12px; font-family: inherit; font-size: 12px; font-weight: 500; color: var(--ink2); background: var(--chip-bg); border: 1px solid var(--chip-border); border-radius: var(--r); padding: 7px 16px; cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: border-color .15s, color .15s }
+.nav-install:hover { border-color: var(--ink3); color: var(--ink) }
+button.mob-install { width: calc(100% + 20px); background: none; border: 0; font: inherit; font-size: 16.5px; font-weight: 400; color: var(--ink2); text-align: left; cursor: pointer; -webkit-appearance: none; appearance: none }
+.mob-link[hidden] { display: none !important }
+@media (max-width: 900px) {
+  .nav-install { display: none !important }
+}
+#cmdk { position: fixed; inset: 0; z-index: 310; display: flex; align-items: flex-start; justify-content: center; padding: 14vh 16px 16px; background: rgba(0,0,0,.35); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); opacity: 0; pointer-events: none; transition: opacity .15s }
+#cmdk.open { opacity: 1; pointer-events: all }
+.cmdk-card { width: 100%; max-width: 480px; background: var(--surface); border: 1px solid var(--border); border-radius: 20px; box-shadow: 0 8px 40px rgba(0,0,0,.18); overflow: hidden }
+#cmdk-input { width: 100%; border: none; border-bottom: 1px solid var(--border); background: none; color: var(--ink); font: 15px"DM Sans", system-ui, sans-serif; padding: 16px 18px; outline: none }
+#cmdk-input::placeholder { color: var(--ink4) }
+#cmdk-list { list-style: none; max-height: 320px; overflow-y: auto; padding: 6px }
+#cmdk-list li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 8px; font-size: 13.5px; color: var(--ink2); cursor: pointer }
+#cmdk-list li small { font-size: 11px; color: var(--ink4); letter-spacing: .04em; text-transform: uppercase }
+#cmdk-list li.active { background: var(--bg); color: var(--ink) }
+#cmdk-list li.none { cursor: default; color: var(--ink4) }
+.cmdk-foot { padding: 8px 16px; border-top: 1px solid var(--border); font-size: 11px; color: var(--ink4) }
+#toast { position: fixed; left: 50%; bottom: 76px; transform: translate(-50%, 10px); z-index: 320; background: var(--ink); color: var(--bg); font-size: 12.5px; font-weight: 500; padding: 9px 18px; border-radius: var(--r); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s }
+#toast.show { opacity: 1; transform: translate(-50%, 0) }
+#ist-clock { font-variant-numeric: tabular-nums }
+.kbd-hint { font: 600 10.5px"DM Sans", system-ui, sans-serif; color: var(--ink4); background: none; border: 1px solid var(--border); border-radius: 6px; padding: 3px 8px; cursor: pointer; transition: color .15s, border-color .15s }
+.kbd-hint:hover { color: var(--ink); border-color: var(--ink3) }
+@media (max-width: 600px) {
+  .kbd-hint, #ist-clock { display: none }
+}
+.skip-link { position: fixed; left: 12px; top: -60px; z-index: 500; background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; font-size: 13px; font-weight: 600; transition: top .15s }
+.skip-link:focus { top: calc(env(safe-area-inset-top, 0px) + 8px) }
+.collab-dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.18); flex-shrink: 0; position: relative }
+.collab-dot::after { content: ""; position: absolute; inset: 0; border-radius: 50%; background: #22c55e; animation: collab-pulse 1.8s ease-out infinite }
+@keyframes collab-pulse { 0% { transform: scale(1); opacity: .6 } 100% { transform: scale(2.6); opacity: 0 } }
+@media (prefers-reduced-motion: reduce) {
+  .collab-dot::after { animation: none }
+}
+.sk-accordion { background: var(--surface); box-shadow: 0 1px 4px rgba(0,0,0,.04) }
+.sk-accordion-body { background: var(--surface) }
+footer { position: fixed; bottom: 0; left: 0; right: 0; z-index: 90; border-top: 1px solid var(--border); background: var(--bg); padding: 6px max(32px,5vw) max(6px, env(safe-area-inset-bottom, 0px)); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px) }
+#content-area { padding-bottom: 44px }
+@media (max-width: 540px) {
+  footer { position: static; backdrop-filter: none; -webkit-backdrop-filter: none; flex-wrap: nowrap; align-items: center; justify-content: space-between; margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px))); margin-top: auto; width: auto; box-sizing: border-box; padding: 10px max(16px, env(safe-area-inset-right, 0px)) max(10px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); gap: 8px }
+  #content-area { padding-bottom: 0; display: flex; flex-direction: column; flex: 1 }
+  .footer-left { font-size: 11px; gap: 6px; min-width: 0; flex: 1; overflow-x: auto; -webkit-overflow-scrolling: touch; flex-wrap: nowrap; scrollbar-width: none }
+  .footer-left::-webkit-scrollbar { display: none }
+  .footer-left strong, .footer-left span, .footer-left a { white-space: nowrap; flex-shrink: 0 }
+  .footer-left strong { font-size: 12px }
+  #kbd-hint { display: none }
+  .footer-links { gap: 6px; flex-shrink: 0 }
+  .footer-link { width: 26px; height: 26px }
+}
+.footer-left { font-size: 12px; color: var(--ink4); display: flex; align-items: center; gap: 10px }
+.footer-left strong { color: var(--ink); font-weight: 600 }
+.footer-links { display: flex; gap: 6px }
+.footer-link { width: 26px; height: 26px; border: 1px solid var(--border); border-radius: 7px; display: flex; align-items: center; justify-content: center; color: var(--ink4); transition: color .15s, border-color .15s }
+.footer-link:hover { color: var(--ink); border-color: var(--border2) }
+.footer-link svg { width: 13px; height: 13px }
+body > #content-area, #content-area > main, .section-collapsible { min-width: 0; max-width: 100% }
+.section-collapsible { box-sizing: border-box }
+@media (max-width: 600px) {
+  #nav { padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+  .section-collapsible, main > #ask { padding-left: 0 !important; padding-right: 0 !important; width: 100%; min-width: 0 }
+  .section-collapsible > *:not(.section-orb) { min-width: 0; max-width: 100% }
+  .facts-table, .sk-accordion { max-width: 100%; box-sizing: border-box }
+  #info-fab { right: 16px }
+}
+@media (max-width: 500px) {
+  .fact-row { min-width: 0 }
+}
+#info-fab { position: relative; right: auto; bottom: auto; width: 26px; height: 26px; padding: 0; border-radius: 7px; border: 1px solid var(--border); background: none; color: var(--ink4); box-shadow: none; transform: none; z-index: auto; cursor: pointer }
+#info-fab:hover { color: var(--ink); border-color: var(--border2); transform: none }
+#info-fab svg { width: 13px; height: 13px }
+#info-fab[aria-expanded="true"] { background: var(--accent); color: var(--accent-fg); border-color: var(--accent) }
+#info-fab .fab-dot { top: -3px; right: -3px; width: 9px; height: 9px; border: 2px solid var(--bg) }
+#info-panel { bottom: calc(52px + env(safe-area-inset-bottom, 0px)); max-height: min(640px, calc(100vh - env(safe-area-inset-top, 0px) - var(--nav-h) - 72px)); max-height: min(640px, calc(100dvh - env(safe-area-inset-top, 0px) - var(--nav-h) - 72px)); transform-origin: bottom right }
+@media (max-width: 600px) {
+  main > #ask { padding: 0 !important; width: auto !important; max-width: none !important; margin-left: calc(-1 * max(16px, env(safe-area-inset-left, 0px))); margin-right: calc(-1 * max(16px, env(safe-area-inset-right, 0px))); height: calc(100vh - env(safe-area-inset-top, 0px) - var(--nav-h) - 64px); height: calc(100dvh - env(safe-area-inset-top, 0px) - var(--nav-h) - 64px); min-height: 0; overflow: hidden }
+  #hero { padding: 0; max-width: none }
+  .chat-shell { border-radius: 0; border-width: 0; box-shadow: none; background: var(--bg) }
+  .chat-head, .chat-dock { background: var(--bg) }
+  .chat-box input { background: var(--surface) }
+  .chat-head { display: none; padding: 8px 14px; justify-content: flex-end }
+  .chat-head-avatar, .chat-head-text { display: none }
+  .chat-thread { padding: 14px 12px }
+  .msg-chips { padding-left: 35px; gap: 7px }
+  .msg-chips .chip { padding: 7px 13px; font-size: 13px }
+}
+@media (min-width: 961px) {
+  #hero { max-width: 760px; padding: 16px 0 12px }
+  .chat-shell { max-width: none }
+}
+.chat-shell:not(.started) .chat-thread { display: none }
+.chat-shell:not(.started) .chat-dock { background: transparent; border-top-color: transparent; padding-top: 0 }
+.chat-shell:not(.started) .chat-box { padding: 0 }
+.chat-shell.started .ask-intro { display: none }
+.ask-intro { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 40px 28px; gap: 18px }
+.ask-intro-title { font-family: "DM Serif Display", serif; font-size: clamp(24px, 4vw, 32px); font-weight: 400; line-height: 1.15; color: var(--ink) }
+.ask-intro-desc { font-size: 14px; color: var(--ink3); line-height: 1.6; max-width: 440px }
+.ask-intro .chat-dock { width: 100%; max-width: 480px }
+.ask-intro-chips-wrap { width: 100%; max-width: 620px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -webkit-overflow-scrolling: touch; cursor: grab; -webkit-mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent) }
+.ask-intro-chips-wrap::-webkit-scrollbar { display: none }
+.ask-intro-chips { display: flex; flex-wrap: nowrap; gap: 8px; width: max-content; will-change: transform }
+.ask-intro-chips .chip { flex-shrink: 0; white-space: nowrap }
+@media (max-width: 600px) {
+  .ask-intro { padding: 24px 20px; gap: 14px }
+  .ask-intro-desc { font-size: 13px }
+  .ask-intro-chips-wrap { max-width: 100% }
+}
+@media (max-width: 540px) {
+  :root { --footer-h: calc(37px + max(10px, env(safe-area-inset-bottom, 0px))) }
+  footer { position: fixed; left: 0; right: 0; bottom: 0; margin: 0; width: auto; background: var(--bg); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px) }
+  #content-area { padding-bottom: var(--footer-h) }
+  main > #ask { height: calc(100vh - 2 * env(safe-area-inset-top, 0px) - var(--nav-h) - var(--footer-h) - env(safe-area-inset-bottom, 0px)); height: calc(100dvh - 2 * env(safe-area-inset-top, 0px) - var(--nav-h) - var(--footer-h) - env(safe-area-inset-bottom, 0px)) }
+  #info-panel { bottom: calc(var(--footer-h) + 8px) }
+}
+</style>
+<style>
+#work .card,#education .card,#badges .cert-card,#reach .reach-intro,#reach .reach-link,#skills .sk-accordion{border-radius:20px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+#work .card:hover,#education .card:hover,#badges .cert-card:hover,#reach .reach-link:hover{border-color:var(--ink3)}
+#skills .sk-accordion-icon{width:34px;height:34px;border-radius:12px;align-items:center;justify-content:center;background:var(--bg);border:1px solid var(--border);color:var(--ink2)}
+#skills .sk-accordion-btn.open .sk-accordion-icon{color:var(--ink)}
+#reach .reach-link-preferred .reach-link-icon {background:var(--bg);color:var(--ink);border:1px solid var(--border)}
+.reach-badge{background:none;color:var(--ink4);padding:0;border-radius:0;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.reach-pill{border:none;background:none;padding:0;color:var(--ink3);font-size:12.5px}
+.section-title{font-size:clamp(24px,4vw,32px);line-height:1.15}
+.reach-grid{align-items:stretch}
+.reach-intro{justify-content:center}
+.reach-links{height:100%}
+.reach-link{flex:1}
+@media (max-width:760px) {
+  .reach-links{height:auto}
+  .reach-link{flex:none}
+}
+.ask-intro-chips-wrap { overflow: hidden; touch-action: pan-y; -webkit-user-select: none; user-select: none }
+.ask-intro-chips-wrap:active { cursor: grabbing }
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal }
+::view-transition-old(root) { z-index: 1 }
+::view-transition-new(root) { z-index: 2 }
+.theme-fade, .theme-fade *, .theme-fade *::before, .theme-fade *::after { transition: background-color .45s ease, color .45s ease, border-color .45s ease, fill .45s ease, stroke .45s ease, box-shadow .45s ease !important }
+@media (prefers-reduced-motion: reduce) { .pl-logo, .pl-bar { animation-duration: .01s; animation-delay: 0s } .pl-bar i { animation: none; width: 100% } }
+/* slimmer header + footer */
+:root{--nav-h:44px}
+.nav-logo{font-size:14px}
+.nav-logo-mark{width:24px;height:24px;border-radius:8px;font-size:10px}
+.nav-links a{padding:4px 10px}
+.nav-cta{padding:5px 16px}
+.nav-install{padding:5px 14px}
+.nav-theme-btn{width:30px;height:30px;border-radius:10px}
+.nav-theme-btn svg{width:14px;height:14px}
+.nav-ham{width:36px;height:36px}
+footer{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
+.footer-link,#info-fab{width:22px;height:22px;border-radius:6px}
+.footer-link svg,#info-fab svg{width:12px;height:12px}
+.kbd-hint{padding:1px 8px}
+#content-area{padding-bottom:34px}
+#info-panel{bottom:calc(40px + env(safe-area-inset-bottom,0px))}
+@media (min-width:601px){main > #ask{height:calc(100vh - env(safe-area-inset-top,0px) - var(--nav-h) - 46px);height:calc(100dvh - env(safe-area-inset-top,0px) - var(--nav-h) - 46px)}}
+@media (max-width:540px){
+  :root{--footer-h:calc(33px + max(6px,env(safe-area-inset-bottom,0px)))}
+  footer{padding:6px max(16px,env(safe-area-inset-right,0px)) max(6px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+  .footer-link{width:22px;height:22px}
+  #info-panel{bottom:calc(var(--footer-h) + 8px)}
+}
+/* chatbar: snug to footer + slimmer */
+:root{--footer-real:calc(31px + env(safe-area-inset-bottom,0px))}
+@media (min-width:541px){
+  main > #ask{height:calc(100vh - env(safe-area-inset-top,0px) - var(--nav-h) - var(--footer-real));height:calc(100dvh - env(safe-area-inset-top,0px) - var(--nav-h) - var(--footer-real))}
+  #content-area{padding-bottom:var(--footer-real)}
+}
+@media (min-width:961px){#hero{padding:12px 0 0}}
+@media (min-width:701px){
+  #hero{justify-content:center}
+  .chat-shell{flex:0 1 auto;max-height:min(680px,100%)}
+}
+.chat-dock{padding-top:6px}
+.chat-box{padding:0 12px 8px;gap:8px}
+.chat-box input{padding:8px 16px;font-size:14px}
+.chat-send{width:36px;height:36px;border-radius:12px}
+.chat-send svg{width:16px;height:16px}
+.chat-shell:not(.started) .chat-box{padding:0}
+@media (max-width:600px){
+  .chat-box{padding:0 10px 6px}
+  .chat-box input{font-size:14px;padding:8px 14px}
+  .chat-send{width:34px;height:34px}
+}
+</style>
+<a href="#content-area" class="skip-link">Skip to content</a>
+<div id="preloader" aria-hidden="true"><div class="pl-inner"><span class="pl-logo">vp</span><span class="pl-bar"><i></i></span></div></div>
+<div id="nav-loader" aria-hidden="true"></div>
+
+<nav id="nav">
+<a href="/" class="nav-logo" aria-label="Home">
+<span class="nav-logo-mark">vp</span>
+Vineet Pratap Singh
+</a>
+<ul class="nav-links">
+<li><a href="/">Ask</a></li>
+<li><a href="/facts">Facts</a></li>
+<li><a href="/work">Work</a></li>
+<li><a href="/skills">Skills</a></li>
+<li><a href="/education">Education</a></li>
+<li><a href="/badges">Badges</a></li>
+<li><a href="https://bl.psv.im" data-ext="1">Blog</a></li>
+<li><a href="https://psv.im/res" data-ext="1">Resources</a></li>
+<li><a href="/reach">Reach</a></li>
+</ul>
+<button class="nav-install js-install" type="button" hidden>Install app</button>
+<a href="mailto:vops@tuta.io" class="nav-cta">Contact</a>
+<button class="nav-theme-btn" id="theme-btn" aria-label="Toggle theme" aria-pressed="false">
+<svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+<svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+</button>
+<button class="nav-ham" id="nav-ham" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="mob-menu">
+<span></span><span></span><span></span>
+</button>
+</nav>
+
+<div id="mob-menu" aria-hidden="true" inert>
+<a href="/" class="mob-link"><span class="mob-link-num">01</span>Ask<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/facts" class="mob-link"><span class="mob-link-num">02</span>Facts<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/work" class="mob-link"><span class="mob-link-num">03</span>Work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/skills" class="mob-link"><span class="mob-link-num">04</span>Skills<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/education" class="mob-link"><span class="mob-link-num">05</span>Education<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/badges" class="mob-link"><span class="mob-link-num">06</span>Badges<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="https://bl.psv.im" data-ext="1" class="mob-link"><span class="mob-link-num">07</span>Blog<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="https://psv.im/res" data-ext="1" class="mob-link"><span class="mob-link-num">08</span>Resources<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/reach" class="mob-link"><span class="mob-link-num">09</span>Reach out<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<button class="mob-link mob-install js-install" type="button" hidden><span class="mob-link-num">10</span>Install app<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+</div>
+<div id="content-area">
+<main>
+
+<section id="ask" style="padding:12px max(32px,5vw) 0;position:relative;overflow:hidden;">
+<div class="hero-orb" aria-hidden="true" style=" pointer-events:none; position:absolute; inset:0; background: radial-gradient(ellipse 70% 55% at 50% 38%, rgba(99,102,241,0.068) 0%, rgba(129,140,248,0.041) 40%, transparent 75%), radial-gradient(ellipse 40% 30% at 75% 20%, rgba(99,102,241,0.036) 0%, transparent 60%), radial-gradient(ellipse 35% 25% at 25% 65%, rgba(129,140,248,0.027) 0%, transparent 60%); z-index:0; "></div>
+<h1 class="sr-only">Vineet Pratap Singh (psvim) — Security Researcher</h1>
+<div id="hero">
+<div class="chat-shell" id="chat-shell">
+<div class="chat-head">
+<span class="chat-head-avatar" aria-hidden="true">vp<span class="collab-dot"></span></span>
+<span class="chat-head-text"><span class="chat-head-name">psvim</span><span class="chat-head-status">Site assistant · Online</span></span>
+</div>
+<div class="ask-intro" id="ask-intro">
+<h2 class="ask-intro-title">Ask me anything about Vineet.</h2>
+<p class="ask-intro-desc">Security researcher by habit, pharmacist by degree — pentesting, CTFs, and vulnerability research, with a particular interest in life sciences. Ask about his projects, CVEs, the pharmacy angle, or how to reach him.</p>
+<div class="chat-dock" id="chat-dock">
+<div class="chat-box" id="chat-box">
+<input type="text" id="chat-input" placeholder="Message psvim…" autocomplete="off" aria-label="Ask a question">
+<button class="chat-send" id="chat-send" aria-label="Send">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+</div>
+</div>
+<div class="ask-intro-chips-wrap" id="ask-intro-chips-wrap">
+<div class="ask-intro-chips" id="ask-intro-chips" role="group" aria-label="Suggested questions"></div>
+</div>
+</div>
+<div class="chat-thread" id="chat-thread" role="log" aria-live="polite" aria-atomic="false" aria-label="Conversation"></div>
+</div>
+</div>
+</section>
+</main>
+
+<section id="facts" class="section section-collapsible" style="padding-left:max(32px,5vw);padding-right:max(32px,5vw);">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 40% at 85% 20%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 15% 80%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Entity</p>
+<h2 class="section-title">Quick facts</h2>
+<p class="section-sub">The basics, in one place.</p>
+<div class="facts-table">
+<div class="fact-row"><span class="fact-k">Full Name</span><span class="fact-v">Vineet Pratap Singh</span></div>
+<div class="fact-row"><span class="fact-k">Handle</span><span class="fact-v">psvim</span></div>
+<div class="fact-row"><span class="fact-k">Education</span><span class="fact-v">B.Pharm — AKTU Lucknow, India · Third Year</span></div>
+<div class="fact-row"><span class="fact-k">Role</span><span class="fact-v">Security Researcher — Infosec &amp; Life Sciences</span></div>
+<div class="fact-row"><span class="fact-k">Languages</span><span class="fact-v">Python · Bash (hands-on) · PHP · Go (AI-assisted) · JavaScript</span></div>
+<div class="fact-row"><span class="fact-k">TryHackMe</span><span class="fact-v"><a href="https://tryhackme.com/p/psvim" target="_blank" rel="noopener noreferrer">psvim</a></span></div>
+<div class="fact-row"><span class="fact-k">Projects</span><span class="fact-v"><a href="https://github.com/psvim" target="_blank" rel="noopener noreferrer">github.com/psvim</a></span></div>
+<div class="fact-row"><span class="fact-k">GitHub</span><span class="fact-v"><a href="https://github.com/psvim" target="_blank" rel="noopener noreferrer">github.com/psvim</a></span></div>
+<div class="fact-row"><span class="fact-k">LinkedIn</span><span class="fact-v"><a href="https://linkedin.com/in/psvim" target="_blank" rel="noopener noreferrer">linkedin.com/in/psvim</a></span></div>
+<div class="fact-row"><span class="fact-k">Email</span><span class="fact-v" data-allow-copy>vops@tuta.io</span></div>
+</div>
+</section>
+
+<section id="work" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 55% 45% at 10% 30%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 45% 35% at 90% 70%,rgba(129,140,248,0.041) 0%,transparent 60%);"></div>
+<p class="section-label">Work</p>
+<h2 class="section-title">Security &amp; research work.</h2>
+<p class="section-sub">Pentesting, CTFs, and vulnerability research generally — plus patient data and pharmacy systems specifically.</p>
+<div style="display:flex;flex-direction:column;gap:14px;">
+<div class="card">
+<span class="card-label">Developer & Security Maintainer · 2024 – Present</span>
+<div class="card-title">DRXStore — Pharmacy Management System</div>
+<div class="card-sub">PHP · MySQL · Self-hosted · <a href="https://github.com/psvim/drxstore" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">github.com/psvim/drxstore</a></div>
+<div class="card-body">A self-hosted system that stores patient records, prescriptions, and staff access logs — exactly the kind of software that shouldn't have easy ways in. Published formal GitHub Security Advisories (up to CVSS 8.8) in coordination with external researchers, remediated critical auth and file-upload bugs, and redesigned staff RBAC to protect patient records, moved the project to GPLv3. The PHP work itself leans on AI to draft and complete the logic; the vulnerability hunting and fixes are not.</div>
+<div class="card-tags"><span class="tag">Patient Data Security</span><span class="tag">PHP (AI-assisted)</span><span class="tag">MySQL</span><span class="tag">GHSA</span><span class="tag">CVSS 8.8</span><span class="tag">RBAC</span></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+<div class="card">
+<span class="card-label">Open Source · 2024 – Present</span>
+<div class="card-title">Open-Source Security Tools</div>
+<div class="card-body">A handful of public repos — mostly small security tools built around healthcare and pharmacy use cases, plus a few scripts for research data handling. Nothing fancy, just things that solve a real problem. <a href="https://github.com/psvim" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">github.com/psvim</a></div>
+<div class="card-tags"><span class="tag">Healthcare Security</span><span class="tag">Research Data</span><span class="tag">Python</span><span class="tag">Bash</span></div>
+</div>
+<div class="card">
+<span class="card-label">Competitive Security · 2025 – Present</span>
+<div class="card-title">TryHackMe</div>
+<div class="card-body">Spends time on CTFs — web exploitation, forensics, OSINT, cryptography. Mostly a way to keep pentesting skills sharp outside of the pharmacy-related work. <a href="https://tryhackme.com/p/psvim" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">tryhackme.com/p/psvim</a></div>
+<div class="card-tags"><span class="tag">Web Exploitation</span><span class="tag">OSINT</span><span class="tag">CTF</span></div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+<div class="card">
+<span class="card-label" style="display:inline-flex;align-items:center;gap:5px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--ink);flex-shrink:0;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>1st Place · AI Innovation · ICS-22 · 2026</span>
+<div class="card-title">PharmI — Drug Solubility Prediction</div>
+<div class="card-body">A machine learning model, written in Python without AI assistance, that predicts how well drugs dissolve with cyclodextrins. Built for a competition, ended up presenting it at a symposium in Moga. Won first place. The same model also raised questions worth asking about how pharmaceutical research data gets trained on and stored.</div>
+<div class="card-tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">R² 0.96</span><span class="tag">Research Data</span></div>
+</div>
+<div class="card">
+<span class="card-label">CTF Competition · Aug 2026</span>
+<div class="card-title">TryHackMe — Hacker Holidays 2026</div>
+<div class="card-body">A TryHackMe holiday CTF — 14 rooms across AI security, cloud, forensics, and malware. Did all of them and wrote up the solutions.</div>
+<div class="card-tags"><span class="tag">AI Security</span><span class="tag">PCAP</span><span class="tag">Forensics</span><span class="tag">Cloud</span></div>
+</div>
+</div>
+<div class="card">
+<span class="card-label">Conference Poster · 2025</span>
+<div class="card-title">In-Silico Cancer Research</div>
+<div class="card-sub">IPGA 37th Annual Conference · Co-authored with the Senior Researcher and faculty guide</div>
+<div class="card-body">A research poster with the Senior Researcher and faculty guide on black seed compounds and cancer targets — computational screening for drug-likeness, done in Python. Presented at the IPGA annual conference. Working with this kind of research data directly is part of why handling it securely isn't an abstract concern.</div>
+<div class="card-tags"><span class="tag">Network Pharmacology</span><span class="tag">SwissADME</span><span class="tag">In-Silico</span><span class="tag">Cancer Research</span></div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section section-collapsible" style="padding-left:max(32px,5vw);padding-right:max(32px,5vw);">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 50% at 80% 15%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 20% 85%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Toolkit</p>
+<h2 class="section-title">What he uses.</h2>
+<p class="section-sub">The tools and languages that come up most, and which ones he writes himself versus with AI in the loop. Click to expand.</p>
+<button type="button" class="ext-btn" id="sk-toggle-all" style="margin:-28px 0 16px;">Expand all</button>
+<div class="sk-accordion" id="sk-accordion">
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn open" data-sk="lang" aria-expanded="true">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+</span>
+<span class="sk-accordion-label">Languages</span>
+<span class="sk-accordion-count">5</span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-lang">
+<p class="sk-accordion-desc">Python and Bash are the two he actually writes himself — no AI in the loop, start to finish. PHP and Go he can read and reason about fine, but for writing them he leans on AI to draft and complete the logic, then checks the output against what the code is actually supposed to do.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">Python — hands-on</span><span class="sk-tag sk-tag-hi">Bash — hands-on</span><span class="sk-tag">PHP — AI-assisted</span><span class="sk-tag">Go — AI-assisted</span><span class="sk-tag">JavaScript</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="db" aria-expanded="false">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+</span>
+<span class="sk-accordion-label">Databases &amp; Systems</span>
+<span class="sk-accordion-count">4</span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-db" hidden>
+<p class="sk-accordion-desc">MySQL for most projects, Linux as the daily driver, Git for everything. GitHub Actions for CI on public repos.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">MySQL</span><span class="sk-tag sk-tag-hi">Linux</span><span class="sk-tag">Git</span><span class="sk-tag">GitHub Actions</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="sec" aria-expanded="false">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+</span>
+<span class="sk-accordion-label">Security</span>
+<span class="sk-accordion-count">6</span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-sec" hidden>
+<p class="sk-accordion-desc">CTFs are practice; DRXStore is where it gets real. That's a system holding patient records and prescription data, and the vulnerabilities found and fixed there — auth bypass, file upload issues — were actual exposure risks, not lab exercises. Standard toolkit: Burp, Nmap, Wireshark, Metasploit.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">Penetration Testing</span><span class="sk-tag sk-tag-hi">Patient Data Security</span><span class="sk-tag">Burp Suite</span><span class="sk-tag">Wireshark</span><span class="sk-tag">Metasploit</span><span class="sk-tag">Nmap</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="ai" aria-expanded="false">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+</span>
+<span class="sk-accordion-label">AI-Assisted Work</span>
+<span class="sk-accordion-count">3</span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-ai" hidden>
+<p class="sk-accordion-desc">This is specifically about PHP and Go, not everything. Those are the two languages where AI tools draft the actual code and complete the logic — he reads it, understands it, and tests it, but doesn't write it unassisted the way he writes Python or Bash. The PharmI model was built the other way: Python, by hand, no AI involved.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">PHP — AI-drafted</span><span class="sk-tag sk-tag-hi">Go — AI-drafted</span><span class="sk-tag">GitHub Copilot</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="ph" aria-expanded="false">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+</span>
+<span class="sk-accordion-label">Pharmacy Sciences</span>
+<span class="sk-accordion-count">4</span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-ph" hidden>
+<p class="sk-accordion-desc">Third-year B.Pharm at AKTU. General infosec — pentesting, CTFs, vulnerability research — came first; the degree added a specific lens on top of it, since understanding how patient records, trial data, and pharmacy systems work in practice makes it clearer what's worth protecting and how it tends to break.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">Pharmacokinetics</span><span class="sk-tag sk-tag-hi">Medicinal Chemistry</span><span class="sk-tag">Pharmacology</span><span class="sk-tag">Quality Assurance</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="education" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 55% 40% at 75% 25%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 25% 75%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Education</p>
+<h2 class="section-title">Where he's studied.</h2>
+<p class="section-sub">Degree, institute, and where things currently stand.</p>
+
+<div class="card" style="margin-bottom:16px;grid-column:1/-1;">
+<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;">
+<div style="flex:1;min-width:200px;">
+<span class="card-label">In Progress · 2024 – 2028</span>
+<div class="card-title" style="font-size:18px;margin-top:6px;">Bachelor of Pharmacy (B.Pharm)</div>
+<div class="card-sub" style="margin-top:4px;">Dr. A.P.J. Abdul Kalam Technical University (AKTU) · Lucknow, India · Third Year</div>
+</div>
+<div style="font-family:'DM Serif Display',serif;font-size:40px;color:var(--accent);opacity:.7;line-height:1;flex-shrink:0;">III</div>
+</div>
+<div class="card-body" style="margin-top:12px;">
+A four-year pharmacy degree. The coursework covers drug formulation, pharmacokinetics, medicinal chemistry, and pharmaceutical analysis. Security interest came first, through CTFs and general pentesting practice; the pharmacy background is what pointed part of it toward patient data and pharmacy systems specifically, rather than being the whole reason for it.
+</div>
+<div class="card-tags" style="margin-top:14px;">
+<span class="tag">Pharmacokinetics</span><span class="tag">Medicinal Chemistry</span><span class="tag">Drug Formulation</span><span class="tag">Pharmaceutical Analysis</span><span class="tag">Quality Assurance</span>
+</div>
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px;">
+<div class="card">
+<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
+<div>
+<span class="card-label">2022 – 2024 · Class XII</span>
+<div class="card-title" style="margin-top:6px;">Higher Secondary — PCB Stream</div>
+</div>
+<div style="font-family:'DM Serif Display',serif;font-size:36px;color:var(--ink);line-height:1;flex-shrink:0;">92.4%</div>
+</div>
+<div class="card-body" style="margin-top:10px;">Physics, Chemistry, Biology. Did well enough to get into pharmacy.</div>
+<div class="card-tags"><span class="tag">Physics</span><span class="tag">Chemistry</span><span class="tag">Biology</span></div>
+</div>
+<div class="card">
+<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
+<div>
+<span class="card-label">2022 · Class X</span>
+<div class="card-title" style="margin-top:6px;">Secondary School — General Science</div>
+</div>
+<div style="font-family:'DM Serif Display',serif;font-size:36px;color:var(--ink);line-height:1;flex-shrink:0;">87%</div>
+</div>
+<div class="card-body" style="margin-top:10px;">General science and math. Solid foundation, nothing dramatic.</div>
+<div class="card-tags"><span class="tag">Science</span><span class="tag">Mathematics</span></div>
+</div>
+</div>
+</section>
+<section id="badges" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 45% at 20% 20%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 45% 35% at 85% 80%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Certifications</p>
+<h2 class="section-title">What he's completed.</h2>
+<p class="section-sub">A short list of finished courses and credentials.</p>
+<style>
+.cert-card { padding: 18px 20px; border: 1px solid var(--border); border-radius: 18px; background: var(--surface); display: flex; flex-direction: column; gap: 10px; transition: border-color .2s, box-shadow .2s }
+.cert-card:hover, .cert-card:focus, .cert-card:focus-within { border-color: var(--border); box-shadow: none; outline: none }
+.cert-card a:focus { outline: none; box-shadow: none }
+.cert-card a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.cert-issuer { display: inline-flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; border: 1px solid var(--border); color: var(--ink4); background: var(--bg); width: fit-content; text-decoration: none; cursor: pointer; transition: color .15s, border-color .15s, background .15s }
+a.cert-issuer:hover { color: var(--ink); border-color: var(--ink3); background: var(--border) }
+.cert-title { font-size: 14.5px; font-weight: 700; color: var(--ink); line-height: 1.3 }
+.cert-meta { font-size: 11.5px; color: var(--ink4) }
+.cert-body { font-size: 12.5px; color: var(--ink3); line-height: 1.6; flex: 1 }
+</style>
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;">
+<div class="cert-card">
+<a href="https://github.com/psvim/pharmi/blob/70945ecb327e17337e3ba7e3ffddd537a29e176c/1e445da2-776e-4c06-a5bd-bbf6f73caa37.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer">ICS-22</a>
+<div class="cert-title">AI Innovation Award — PharmI Presentation</div>
+<div class="cert-meta">2026 · Moga</div>
+<div class="cert-body">1st place, AI Innovation track, for the PharmI drug-solubility prediction model at the ICS-22 cyclodextrin research symposium.</div>
+</div>
+<div class="cert-card">
+<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-ICFTLN1XAO.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer">TryHackMe</a>
+<div class="cert-title">Hacker Holidays — Byte Lotus</div>
+<div class="cert-meta">Aug 2026</div>
+<div class="cert-body">A holiday CTF on TryHackMe — 14 rooms. Finished all of them.</div>
+</div>
+<div class="cert-card">
+<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-7TVZKQ9WUB.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer">TryHackMe</a>
+<div class="cert-title">Cyber Security 101</div>
+<div class="cert-meta">Jul 2026</div>
+<div class="cert-body">TryHackMe's foundational security path — networking, cryptography, web basics, defensive concepts.</div>
+</div>
+<div class="cert-card">
+<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-SUIGZAAOTB.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer">TryHackMe</a>
+<div class="cert-title">Pre Security</div>
+<div class="cert-meta">Jun 2026</div>
+<div class="cert-body">Networking, Linux basics, web fundamentals. The starting point before diving into actual pentesting.</div>
+</div>
+<div class="cert-card">
+<a href="https://www.linkedin.com/learning/certificates/21fef1b075f062b0bbf375134b5941a00c7a06c7f72e7f2d7a9ee257ce7f747e/" target="_blank" class="cert-issuer" rel="noopener noreferrer">LinkedIn Learning</a>
+<div class="cert-title">Microsoft Copilot: Prompt Writing</div>
+<div class="cert-meta">May 2026</div>
+<div class="cert-body">Prompt engineering basics — the same workflow used for the AI-assisted PHP and Go work.</div>
+</div>
+<div class="cert-card">
+<a href="https://www.linkedin.com/learning/certificates/566ed3545a8707fafdcea2e850f9940d49216f6d9740422c1fc34b3273cb6ef6/" target="_blank" class="cert-issuer" rel="noopener noreferrer">LinkedIn Learning</a>
+<div class="cert-title">Practical GitHub Actions</div>
+<div class="cert-meta">May 2026</div>
+<div class="cert-body">CI/CD pipelines, workflow automation, secrets management. Used across his GitHub projects.</div>
+</div>
+<div class="cert-card">
+<a href="https://www.skills.google/public_profiles/fee98caa-4166-4be0-86d5-b5f05e95c2fb/badges/23495858" target="_blank" class="cert-issuer" rel="noopener noreferrer">Google Cloud</a>
+<div class="cert-title">Generative AI — Skill Badge</div>
+<div class="cert-meta">Apr 2026</div>
+<div class="cert-body">LLM basics, generative model fundamentals, responsible AI. Google Cloud Skills Boost badge.</div>
+</div>
+<div class="cert-card">
+<a href="https://simpli-web.app.link/e/hGdQswzsaWb" target="_blank" class="cert-issuer" rel="noopener noreferrer">Simplilearn</a>
+<div class="cert-title">Computer Networking</div>
+<div class="cert-meta">2025</div>
+<div class="cert-body">OSI model, TCP/IP, subnetting, routing protocols. The networking theory behind a lot of the security work.</div>
+</div>
+<div class="cert-card">
+<a href="https://simpli-web.app.link/e/XGxxzwSL5Vb" target="_blank" class="cert-issuer" rel="noopener noreferrer">Simplilearn</a>
+<div class="cert-title">Introduction to Cybersecurity</div>
+<div class="cert-meta">2025</div>
+<div class="cert-body">Security basics — threat vectors, defences, best practices. Where the security interest became more formal.</div>
+</div>
+</div>
+</section>
+<section id="reach" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 50% at 50% 10%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 80% 85%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Contact</p>
+<h2 class="section-title">Get in touch.</h2>
+<p class="section-sub">Security research, pentesting, life sciences data, or just a CTF to compare notes on — open to hearing about it.</p>
+<div class="reach-grid">
+<div class="reach-intro">
+<span class="reach-pill"><span class="collab-dot" aria-hidden="true"></span>Open to Collaboration</span>
+<p class="reach-bio">Got a project, a question, or just want to connect — email's the quickest way to reach him. LinkedIn and GitHub work too.</p>
+<div class="reach-actions">
+<button type="button" class="ext-btn primary js-copy-email">Copy email</button>
+<button type="button" class="ext-btn js-save-contact">Save contact</button>
+</div>
+<div class="reach-tags">
+<span class="tag">Security tooling</span><span class="tag">Patient data security</span><span class="tag">Research data security</span><span class="tag">Pentesting</span><span class="tag">CTF collaboration</span><span class="tag">Open source</span>
+</div>
+</div>
+<div class="reach-links">
+<a href="mailto:vops@tuta.io" class="reach-link reach-link-preferred">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">Email <span class="reach-badge">Preferred</span></span>
+<span class="reach-link-v" data-allow-copy>vops@tuta.io</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+<a href="https://github.com/psvim" target="_blank" rel="noopener noreferrer" class="reach-link">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">GitHub</span>
+<span class="reach-link-v">github.com/psvim</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+<a href="https://linkedin.com/in/psvim" target="_blank" rel="noopener noreferrer" class="reach-link">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43A2.07 2.07 0 1 1 5.34 3.3a2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">LinkedIn</span>
+<span class="reach-link-v">linkedin.com/in/psvim</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+<a href="https://tryhackme.com/p/psvim" target="_blank" rel="noopener noreferrer" class="reach-link">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">TryHackMe</span>
+<span class="reach-link-v">psvim</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+</div>
+</div>
+</section>
+</div>
+
+<div id="cmdk" role="dialog" aria-modal="true" aria-label="Command menu" aria-hidden="true">
+<div class="cmdk-card">
+<input id="cmdk-input" type="text" placeholder="Type a command or search…" autocomplete="off" aria-label="Command">
+<ul id="cmdk-list" role="listbox"></ul>
+<div class="cmdk-foot">↑↓ move · Enter select · Esc close</div>
+</div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div id="ext-modal" role="dialog" aria-modal="true" aria-labelledby="ext-title" aria-hidden="true">
+<div class="ext-card">
+<span class="card-label">External site</span>
+<div class="ext-title" id="ext-title">You are leaving psv.im</div>
+<div class="ext-body">This link opens an external website in a new tab. Vineet does not control its content or privacy practices — see this site's <a href="/privacy.html" style="color:inherit;border-bottom:1px solid currentColor;">Privacy Policy</a> for what psv.im itself does.</div>
+<div class="ext-url" id="ext-url"></div>
+<div class="ext-actions">
+<button class="ext-btn" id="ext-cancel" type="button">Cancel</button>
+<button class="ext-btn primary" id="ext-go" type="button">Continue</button>
+</div>
+</div>
+</div>
+<footer>
+<div class="footer-left">
+<strong>Vineet Pratap Singh</strong>
+<span>© 2024–2026 psvim</span>
+<a href="/privacy.html" style="color:var(--ink4);border-bottom:1px solid var(--border2);">Privacy Policy</a>
+<span id="ist-clock" title="Local time in India"></span>
+<button type="button" class="kbd-hint" id="kbd-hint" aria-label="Open command menu">Ctrl K</button>
+</div>
+<div class="footer-links">
+<button type="button" id="info-fab" class="footer-link" aria-label="Site status and tech info" aria-expanded="false" aria-controls="info-panel" title="Site status &amp; tech info">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg>
+<span class="fab-dot" id="fab-dot"></span>
+</button>
+<a href="https://www.skills.google/public_profiles/fee98caa-4166-4be0-86d5-b5f05e95c2fb" target="_blank" class="footer-link" aria-label="Google profile" title="Google profile" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.35 11.1H12v2.98h5.35c-.23 1.4-1.64 4.1-5.35 4.1-3.22 0-5.85-2.67-5.85-5.96S8.78 6.26 12 6.26c1.83 0 3.06.78 3.76 1.45l2.56-2.47C16.68 3.7 14.55 2.75 12 2.75 6.89 2.75 2.75 6.89 2.75 12S6.89 21.25 12 21.25c5.35 0 8.9-3.76 8.9-9.05 0-.61-.07-1.07-.15-1.1z"/></svg>
+</a>
+<a href="https://github.com/psvim" target="_blank" class="footer-link" aria-label="GitHub" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+</a>
+<a href="https://linkedin.com/in/psvim" target="_blank" class="footer-link" aria-label="LinkedIn" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43A2.07 2.07 0 1 1 5.34 3.3a2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+</a>
+<a href="https://tryhackme.com/p/psvim" target="_blank" class="footer-link" aria-label="TryHackMe" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+</a>
+</div>
+</footer>
+<div id="info-panel" role="dialog" aria-label="Site status and tech info" aria-hidden="true" tabindex="-1">
+<div class="ip-head">
+<span class="ip-title">Site status</span>
+<button type="button" class="ip-btn" id="ip-refresh" aria-label="Refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button>
+<button type="button" class="ip-btn" id="ip-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div id="ip-body"></div>
+<div class="ip-foot">Deploy data: api.github.com · IP &amp; location: api.ip.sb. Requested only when you open this panel. Location is approximate. <a href="/privacy.html" style="color:inherit;border-bottom:1px solid var(--border2);">Privacy Policy</a></div>
+</div>
+<script src="/assets/app.js" defer></script>
+</body></html>
