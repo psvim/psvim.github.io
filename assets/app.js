@@ -1,44 +1,33 @@
 var EMK = 'psvim26', EME = [6,28,6,26,45,70,67,4,18,88,0,2];
 function EM(){ var o = ''; for (var i = 0; i < EME.length; i++) o += String.fromCharCode(EME[i] ^ EMK.charCodeAt(i % EMK.length)); return o; }
 function emReveal(el){ var out = el.hasAttribute('data-em-out') ? el : el.querySelector('[data-em-out]'); if (out) out.textContent = EM(); }
-var EM_HOLD_MS = 700;
 (function(){
   var st = document.createElement('style');
-  st.textContent = '[data-em="hold"],[data-em="show"]{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}[data-em-out].em-revealed{-webkit-user-select:text;user-select:text}';
+  st.textContent = '[data-em="hold"],[data-em="show"]{-webkit-touch-callout:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent;cursor:pointer}[data-em-out]:not(.em-revealed){-webkit-user-select:none;user-select:none}[data-em-out].em-revealed{-webkit-user-select:text;user-select:text}';
   document.head.appendChild(st);
-  var timer = null, active = null;
-  function holdEl(t){ return t && t.closest ? t.closest('[data-em="hold"],[data-em="show"]') : null; }
-  function done(el){ emReveal(el); el.setAttribute('data-em-done', '1'); var o = el.hasAttribute('data-em-out') ? el : el.querySelector('[data-em-out]'); if (o) o.classList.add('em-revealed'); }
-  function startHold(el){
-    if (el.getAttribute('data-em-done')) return;
-    cancelHold(); active = el; el.classList.add('em-holding');
-    timer = setTimeout(function(){ timer = null; el.classList.remove('em-holding'); done(el); }, EM_HOLD_MS);
-  }
-  function cancelHold(){ if (timer) { clearTimeout(timer); timer = null; } if (active) { active.classList.remove('em-holding'); active = null; } }
-  document.addEventListener('pointerdown', function(e){
-    if (e.pointerType === 'mouse' && e.button !== 0) return;
-    var el = holdEl(e.target); if (el) startHold(el);
+  function emEl(t){ return t && t.closest ? t.closest('[data-em]') : null; }
+  function outOf(el){ return el.hasAttribute('data-em-out') ? el : el.querySelector('[data-em-out]'); }
+  function done(el){ emReveal(el); el.setAttribute('data-em-done', '1'); var o = outOf(el); if (o) o.classList.add('em-revealed'); }
+  document.querySelectorAll('[data-em-out]').forEach(function(o){
+    var host = o.closest('[data-em]');
+    if (!host || !host.getAttribute('data-em-done')) o.textContent = 'Click to reveal';
   });
-  ['pointerup','pointercancel','pointerleave','scroll'].forEach(function(n){ document.addEventListener(n, cancelHold, true); });
-  document.addEventListener('contextmenu', function(e){ if (holdEl(e.target)) e.preventDefault(); });
+  function activate(el, e){
+    var mode = el.getAttribute('data-em');
+    if (mode === 'mail') { e.preventDefault(); emReveal(el); window.location.href = 'mailto:' + EM(); return; }
+    e.preventDefault();
+    if (!el.getAttribute('data-em-done')) { done(el); return; }
+    if (mode === 'hold') window.location.href = 'mailto:' + EM();
+  }
+  document.addEventListener('click', function(e){
+    var el = emEl(e.target); if (el) activate(el, e);
+  });
   document.addEventListener('keydown', function(e){
     if (e.key !== 'Enter' && e.key !== ' ') return;
-    var el = holdEl(e.target); if (!el) return;
-    e.preventDefault();
-    if (!e.repeat) startHold(el);
+    var el = emEl(e.target); if (!el || el.getAttribute('data-em') === 'mail') return;
+    if (e.repeat) { e.preventDefault(); return; }
+    activate(el, e);
   });
-    document.addEventListener('keyup', function(e){ if (e.key === 'Enter' || e.key === ' ') cancelHold(); });
-    document.addEventListener('click', function(e){
-      var el = e.target.closest ? e.target.closest('[data-em]') : null;
-      if (!el) return;
-      var mode = el.getAttribute('data-em');
-      if (mode === 'mail') { e.preventDefault(); emReveal(el); window.location.href = 'mailto:' + EM(); }
-      else if (mode === 'show') { e.preventDefault(); }
-      else if (mode === 'hold') {
-        e.preventDefault();
-        if (el.getAttribute('data-em-done')) window.location.href = 'mailto:' + EM();
-      }
-    });
 })();
 (function(){
   var minShow = 250;
@@ -539,19 +528,15 @@ function resetChat(){
   var row = document.getElementById('ask-intro-chips');
   if (!wrap || !row) return;
   var still = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
-  (still ? CHIPS : CHIPS.concat(CHIPS)).forEach(function(c, i){
+  CHIPS.concat(CHIPS).forEach(function(c, i){
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'chip'; b.dataset.q = c[0]; b.textContent = c[1];
     if (i >= CHIPS.length) { b.setAttribute('aria-hidden', 'true'); b.tabIndex = -1; }
     row.appendChild(b);
   });
-  if (still) {
-    wrap.style.cssText = 'overflow:visible;-webkit-mask-image:none;mask-image:none;cursor:auto';
-    row.style.cssText = 'flex-wrap:wrap;width:auto;justify-content:center;transform:none';
-  }
   // Smooth, flowy marquee: time-based motion on a GPU transform (sub-pixel, no scrollLeft rounding),
   // eased pause/resume, and drag-to-scroll with momentum.
-  var BASE = 0.04;                 // px per ms (~40px/s)
+  var BASE = still ? 0 : 0.04;                 // px per ms (~40px/s)
 var pos = 0, vel = 0, cur = BASE, last = 0, raf = null;
 var hover = false, dragging = false, holdUntil = 0, moved = 0, lastX = 0, lastT = 0, suppress = false;
 function loopPos(){ var h = (row.scrollWidth + (parseFloat(getComputedStyle(row).columnGap) || 8)) / 2; if (h > 0) { pos = pos % h; if (pos < 0) pos += h; } }
@@ -573,7 +558,7 @@ function step(t){
 wrap.addEventListener('focusin', function(){ hover = true; });
 wrap.addEventListener('focusout', function(){ hover = false; });
 wrap.addEventListener('pointerdown', function(e){
-  if (still || e.button > 0) return;
+  if (e.button > 0) return;
   dragging = true; moved = 0; vel = 0; lastX = e.clientX; lastT = performance.now();
 });
 window.addEventListener('pointermove', function(e){
@@ -593,7 +578,6 @@ function endDrag(e){
 }
 // Desktop: mouse wheel / trackpad scroll moves the chips sideways, like a swipe on mobile.
 wrap.addEventListener('wheel', function(e){
-  if (still) return;
   var d = Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY;
   if (e.deltaMode === 1) d *= 16;
   if (!d) return;
