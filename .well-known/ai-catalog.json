@@ -1,0 +1,66 @@
+{
+  "@context": "https://agenticresourcediscovery.org/context/v1",
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:psv.im:doc:llms-txt",
+      "displayName": "AI Assistant Site Summary (llms.txt)",
+      "description": "Markdown summary of Vineet Pratap Singh (psvim) and psv.im: work, skills, certifications, availability and contact. Static site with no public APIs, MCP servers, A2A agents or authentication endpoints. Permitted for real-time AI grounding and Q&A.",
+      "type": "text/markdown",
+      "url": "https://psv.im/llms.txt",
+      "representativeQueries": [
+        "Who is Vineet Pratap Singh (psvim)?",
+        "What projects and work are featured on psv.im?",
+        "Is Vineet Pratap Singh open to internships?"
+      ]
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:psv.im:policy:robots-txt",
+      "displayName": "Robots Exclusion Rules & Content Signals",
+      "description": "Crawler rules and content signals for psv.im: open to search indexing and user-requested AI lookups; AI model training is not permitted.",
+      "type": "text/plain",
+      "url": "https://psv.im/robots.txt",
+      "representativeQueries": [
+        "Am I allowed to crawl or index psv.im?",
+        "Can psv.im content be used for AI model training? (No.)",
+        "Which AI crawlers are allowed on psv.im?"
+      ]
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:psv.im:doc:sitemap",
+      "displayName": "XML Sitemap",
+      "description": "Sitemap of indexable URLs on psv.im.",
+      "type": "application/xml",
+      "url": "https://psv.im/sitemap.xml",
+      "representativeQueries": [
+        "What pages does psv.im have?"
+      ]
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:psv.im:policy:security-txt",
+      "displayName": "Security Contact & Responsible Disclosure",
+      "description": "RFC 9116 security contact for reporting vulnerabilities in psv.im.",
+      "type": "text/plain",
+      "url": "https://psv.im/.well-known/security.txt",
+      "representativeQueries": [
+        "How do I report a security vulnerability on psv.im?",
+        "What is the security contact for psv.im?"
+      ]
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:psv.im:policy:privacy-policy",
+      "displayName": "Privacy Policy",
+      "description": "What psv.im collects from visitors and how it is handled.",
+      "type": "text/html",
+      "url": "https://psv.im/privacy.html",
+      "representativeQueries": [
+        "What data does psv.im collect from visitors?",
+        "Read the privacy policy for psv.im."
+      ]
+    }
+  ]
+}

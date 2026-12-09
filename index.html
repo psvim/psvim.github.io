@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style id="fb">html{display:none!important}</style>
+<script>if(self===top){var fb=document.getElementById("fb");fb.parentNode.removeChild(fb)}else{try{top.location=self.location}catch(e){}}</script>
+
+<script type="text/javascript">
+(function(l) {
+  if (l.search[1] === '/') {
+    var decoded = l.search.slice(1).split('&').map(function(s) {
+      return s.replace(/~and~/g, '&');
+    }).join('?');
+    window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
+  }
+}(window.location));
+</script>
+
+<title>Vineet Pratap Singh (psvim) — Security Researcher</title>
+<meta name="description" content="Vineet Pratap Singh (psvim), security researcher and B.Pharm student: pentesting, CTFs and vulnerability research with a focus on life sciences.">
+<meta name="author" content="Vineet Pratap Singh">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="application-name" content="Vineet Pratap Singh">
+<meta name="apple-mobile-web-app-title" content="Vineet Pratap Singh">
+<meta name="format-detection" content="telephone=no">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' https://*.psv.im data:; connect-src 'self' https://*.psv.im https://api.github.com https://api.ip.sb https://*.cloudflareinsights.com; object-src 'none'; frame-src 'none'; worker-src 'self'; manifest-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+
+<link rel="manifest" href="/site.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="canonical" href="https://psv.im/">
+<link rel="alternate" type="application/xml" href="https://psv.im/sitemap.xml" title="Sitemap">
+<link rel="alternate" type="text/markdown" href="https://psv.im/llms.txt" title="Markdown summary for AI assistants">
+<link rel="alternate" type="application/json" href="https://psv.im/.well-known/ai-catalog.json" title="Agentic resource catalog">
+<link rel="ard" href="/.well-known/ard.json" type="application/json">
+
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://psv.im/">
+<meta property="og:title" content="Vineet Pratap Singh (psvim) — Security Researcher">
+<meta property="og:description" content="Vineet Pratap Singh (psvim), security researcher and B.Pharm student: pentesting, CTFs and vulnerability research with a focus on life sciences.">
+<meta property="og:image" content="https://psv.im/assets/images/og-image.png?v=20261205">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Vineet Pratap Singh — security researcher">
+<meta property="og:site_name" content="psvim">
+<meta property="og:locale" content="en_IN">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Vineet Pratap Singh (psvim) — Security Researcher">
+<meta name="twitter:description" content="Vineet Pratap Singh (psvim), security researcher and B.Pharm student: pentesting, CTFs and vulnerability research with a focus on life sciences.">
+<meta name="twitter:image" content="https://psv.im/assets/images/og-image.png?v=20261205">
+<meta name="twitter:image:alt" content="Vineet Pratap Singh — security researcher">
+
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111110'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='system-ui,sans-serif' font-size='13' font-weight='800' fill='%23f2f2ef' letter-spacing='-0.3'%3Evp%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="/assets/images/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png" sizes="180x180">
+<meta name="theme-color" content="#111110" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2f2ef" media="(prefers-color-scheme: light)">
+<meta name="msapplication-TileColor" content="#111110">
+
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="preload" href="/assets/fonts/dm-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/dm-serif-display-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="/assets/fonts.css"></noscript>
+<script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('vps-theme')||'light')}catch(e){}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "psvim — Vineet Pratap Singh",
+  "alternateName": "Vineet Pratap Singh",
+  "url": "https://psv.im/",
+  "description": "Personal site of Vineet Pratap Singh (psvim): security researcher focused on pentesting, CTFs, and vulnerability research in life sciences.",
+  "inLanguage": "en",
+  "publisher": { "@type": "Person", "name": "Vineet Pratap Singh" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": "https://psv.im/#profile",
+  "url": "https://psv.im/",
+  "name": "Vineet Pratap Singh (psvim) — Security Researcher",
+  "inLanguage": "en",
+  "dateModified": "2026-12-05T00:00:00Z",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://psv.im/#person",
+    "name": "Vineet Pratap Singh",
+    "alternateName": "psvim",
+    "url": "https://psv.im/",
+    "image": "https://psv.im/assets/images/og-image.png?v=20261205",
+    "jobTitle": "Security Researcher",
+    "description": "Security researcher and third-year B.Pharm student. Developer and security maintainer of the open-source DRXStore pharmacy system; focus on patient data and pharmaceutical research data security.",
+    "knowsAbout": [
+      "Penetration Testing",
+      "Vulnerability Research",
+      "Patient Data Security",
+      "Pharmaceutical Research Data Security",
+      "CTF",
+      "Python"
+    ],
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "Dr. A.P.J. Abdul Kalam Technical University (AKTU)",
+      "address": "Lucknow, India"
+    },
+    "sameAs": [
+      "https://github.com/psvim",
+      "https://linkedin.com/in/psvim",
+      "https://tryhackme.com/p/psvim",
+      "https://bl.psv.im"
+    ]
+  }
+}
+</script>
+</head><body>
+<a href="#content-area" class="skip-link">Skip to content</a>
+<div id="preloader" aria-hidden="true" role="presentation"><div class="pl-inner"><span class="pl-logo">vp</span><span class="pl-bar"><i></i></span></div></div>
+<div id="nav-loader" aria-hidden="true"></div>
+
+<nav id="nav" aria-label="Primary">
+<a href="/" class="nav-logo" aria-label="Home">
+<span class="nav-logo-mark">vp</span>
+Vineet Pratap Singh
+</a>
+<ul class="nav-links">
+<li><a href="/">Ask</a></li>
+<li><a href="/facts">Facts</a></li>
+<li><a href="/work">Work</a></li>
+<li><a href="/skills">Skills</a></li>
+<li><a href="/badges">Badges</a></li>
+<li><a href="https://bl.psv.im" data-ext="1">Blog</a></li>
+<li><a href="https://psv.im/res" data-ext="1">Resources</a></li>
+<li><a href="/reach">Reach</a></li>
+</ul>
+<button class="nav-install js-install" type="button" hidden>Install app</button>
+<a href="/reach" class="nav-cta" data-em="mail">Contact</a>
+<button class="nav-theme-btn" id="theme-btn" aria-label="Dark mode" aria-pressed="false">
+<svg id="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M2 12h2M20 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+<svg id="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:none" aria-hidden="true" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+</button>
+<button class="nav-ham" id="nav-ham" aria-label="Menu" aria-haspopup="true" aria-expanded="false" aria-controls="mob-menu">
+<span></span><span></span><span></span>
+</button>
+</nav>
+
+<div id="mob-menu" role="navigation" aria-label="Mobile menu" aria-hidden="true" inert>
+<a href="/" class="mob-link"><span class="mob-link-num">01</span>Ask<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/facts" class="mob-link"><span class="mob-link-num">02</span>Facts<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/work" class="mob-link"><span class="mob-link-num">03</span>Work<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/skills" class="mob-link"><span class="mob-link-num">04</span>Skills<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/badges" class="mob-link"><span class="mob-link-num">05</span>Badges<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="https://bl.psv.im" data-ext="1" class="mob-link"><span class="mob-link-num">06</span>Blog<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="https://psv.im/res" data-ext="1" class="mob-link"><span class="mob-link-num">07</span>Resources<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<a href="/reach" class="mob-link"><span class="mob-link-num">08</span>Reach out<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+<button class="mob-link mob-install js-install" type="button" hidden><span class="mob-link-num">09</span>Install app<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+</div>
+<div id="mob-backdrop" aria-hidden="true"></div>
+<div id="content-area" tabindex="-1">
+<main>
+
+<section id="ask" aria-labelledby="ask-h1" style="padding:12px max(32px,5vw) 0;position:relative;overflow:hidden;">
+<div class="hero-orb" aria-hidden="true" style=" pointer-events:none; position:absolute; inset:0; background: radial-gradient(ellipse 70% 55% at 50% 38%, rgba(99,102,241,0.068) 0%, rgba(129,140,248,0.041) 40%, transparent 75%), radial-gradient(ellipse 40% 30% at 75% 20%, rgba(99,102,241,0.036) 0%, transparent 60%), radial-gradient(ellipse 35% 25% at 25% 65%, rgba(129,140,248,0.027) 0%, transparent 60%); z-index:0; "></div>
+<h1 class="sr-only" id="ask-h1">Vineet Pratap Singh (psvim) — Security Researcher</h1>
+<div id="hero">
+<div class="chat-shell" id="chat-shell" role="region" aria-label="Site assistant">
+<div class="chat-head">
+<span class="chat-head-avatar" aria-hidden="true">vp<span class="collab-dot"></span></span>
+<span class="chat-head-text"><span class="chat-head-name">psvim</span><span class="chat-head-status">Site assistant · Online</span></span>
+</div>
+<div class="ask-intro" id="ask-intro">
+<h2 class="ask-intro-title">Ask about Vineet.</h2>
+<p class="ask-intro-desc">Pentesting, CTFs, and vulnerability research, focused on life sciences. Ask about his projects, advisories, background, or contact. Answers come from this site.</p>
+<div class="chat-dock" id="chat-dock">
+<div class="chat-box" id="chat-box">
+<input type="text" id="chat-input" placeholder="Message psvim…" autocomplete="off" aria-label="Ask a question">
+<button class="chat-sound-toggle" id="chat-sound-toggle" type="button" aria-pressed="true" aria-label="Mute chat sounds" title="Sound on">
+<svg class="icon-sound-on" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 5V4L8 9H4z"/><path d="M16.2 8.8a5 5 0 0 1 0 6.4"/><path d="M18.9 6.3a8.5 8.5 0 0 1 0 11.4"/></svg>
+<svg class="icon-sound-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M4 9v6h4l5 5V4L8 9H4z"/><path d="M23 9l-6 6M17 9l6 6"/></svg>
+</button>
+<button class="chat-send" id="chat-send" aria-label="Send">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+</button>
+</div>
+</div>
+<div class="ask-intro-chips-wrap" id="ask-intro-chips-wrap">
+<div class="ask-intro-chips" id="ask-intro-chips" role="group" aria-label="Suggested questions"></div>
+</div>
+</div>
+<div class="chat-thread" id="chat-thread" role="log" aria-live="polite" aria-atomic="false" aria-label="Conversation"></div>
+</div>
+</div>
+</section>
+
+<section id="facts" class="section section-collapsible" style="padding-left:max(32px,5vw);padding-right:max(32px,5vw);" aria-labelledby="facts-h">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 40% at 85% 20%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 15% 80%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Entity</p>
+<h2 class="section-title" id="facts-h">Quick facts</h2>
+<p class="section-sub">The basics, in one place.</p>
+<div class="facts-table" role="table" aria-label="Quick facts about Vineet Pratap Singh">
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">Full Name</span><span role="cell" class="fact-v">Vineet Pratap Singh</span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">Handle</span><span role="cell" class="fact-v">psvim</span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">Education</span><span role="cell" class="fact-v">B.Pharm student — AKTU Lucknow, India · Third year (2024–2028)</span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">Role</span><span role="cell" class="fact-v">Security Researcher — Infosec &amp; Life Sciences</span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">Languages</span><span role="cell" class="fact-v">Python · Bash (hands-on) · PHP · Go (AI-assisted) · JavaScript</span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">TryHackMe</span><span role="cell" class="fact-v"><a href="https://tryhackme.com/p/psvim" target="_blank" rel="noopener noreferrer">psvim</a></span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">GitHub</span><span role="cell" class="fact-v"><a href="https://github.com/psvim" target="_blank" rel="noopener noreferrer">github.com/psvim</a></span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">LinkedIn</span><span role="cell" class="fact-v"><a href="https://linkedin.com/in/psvim" target="_blank" rel="noopener noreferrer">linkedin.com/in/psvim</a></span></div>
+<div class="fact-row" role="row"><span class="fact-k" role="rowheader">Email</span><span role="cell" class="fact-v" data-allow-copy data-em="show" data-em-out tabindex="0">Press and hold to reveal</span></div>
+</div>
+</section>
+
+<section id="work" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);" aria-labelledby="work-h">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 55% 45% at 10% 30%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 45% 35% at 90% 70%,rgba(129,140,248,0.041) 0%,transparent 60%);"></div>
+<p class="section-label">Work</p>
+<h2 class="section-title" id="work-h">Security &amp; research work.</h2>
+<p class="section-sub">Projects, research, and competitions.</p>
+<div style="display:flex;flex-direction:column;gap:14px;">
+<div class="card">
+<span class="card-label">Developer & Security Maintainer · 2024 – Present</span>
+<div class="card-title" role="heading" aria-level="3">DRXStore — Pharmacy Management System</div>
+<div class="card-sub">PHP · MySQL · Self-hosted · <a href="https://github.com/psvim/drxstore" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">github.com/psvim/drxstore</a> · <a href="https://github.com/psvim/drxstore/security/advisories" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">Security advisories</a></div>
+<div class="card-body">Self-hosted system holding patient records, prescriptions, and staff access logs. Published GitHub Security Advisories (highest rated CVSS 8.8, High severity) and worked with external researchers on them. Fixed auth-bypass and file-upload vulnerabilities, redesigned staff RBAC, and moved the project to GPLv3. The PHP is AI-assisted; finding and fixing the vulnerabilities was done by hand.</div>
+<div class="card-tags"><span class="tag">Patient Data Security</span><span class="tag">PHP (AI-assisted)</span><span class="tag">MySQL</span><span class="tag">GHSA</span><span class="tag">CVSS 8.8</span><span class="tag">RBAC</span></div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+<div class="card">
+<span class="card-label">Open Source · 2024 – Present</span>
+<div class="card-title" role="heading" aria-level="3">Open-Source Security Tools</div>
+<div class="card-body">Small security tools for healthcare and pharmacy use cases, plus scripts for research data handling. <a href="https://github.com/psvim" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">github.com/psvim</a></div>
+<div class="card-tags"><span class="tag">Healthcare Security</span><span class="tag">Research Data</span><span class="tag">Python</span><span class="tag">Bash</span></div>
+</div>
+<div class="card">
+<span class="card-label">Competitive Security · 2025 – Present</span>
+<div class="card-title" role="heading" aria-level="3">TryHackMe</div>
+<div class="card-body">Top 1% globally on TryHackMe (see the profile for the current rank). CTFs across web exploitation, forensics, OSINT, and cryptography. <a href="https://tryhackme.com/p/psvim" target="_blank" style="color:var(--ink3);" rel="noopener noreferrer">tryhackme.com/p/psvim</a></div>
+<div class="card-tags"><span class="tag">Web Exploitation</span><span class="tag">OSINT</span><span class="tag">CTF</span></div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;">
+<div class="card">
+<span class="card-label" style="display:inline-flex;align-items:center;gap:5px;"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="color:var(--ink);flex-shrink:0;"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>1st Place · AI Innovation · ICS-22 · 2026</span>
+<div class="card-title" role="heading" aria-level="3">PharmI — Drug Solubility Prediction</div>
+<div class="card-body">A machine learning model, written in Python without AI assistance, that predicts how well drugs dissolve with cyclodextrins. Built for a competition and presented at the ICS-22 symposium in Moga, where it won first place in the AI Innovation track.</div>
+<div class="card-tags"><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">R² 0.96</span><span class="tag">Research Data</span></div>
+</div>
+<div class="card">
+<span class="card-label">CTF Competition · Aug 2026</span>
+<div class="card-title" role="heading" aria-level="3">TryHackMe — Hacker Holidays 2026</div>
+<div class="card-body">A TryHackMe holiday CTF — 14 rooms across AI security, cloud, forensics, and malware. Did all of them and wrote up the solutions.</div>
+<div class="card-tags"><span class="tag">AI Security</span><span class="tag">PCAP</span><span class="tag">Forensics</span><span class="tag">Cloud</span></div>
+</div>
+</div>
+<div class="card">
+<span class="card-label">Conference Poster · 2025</span>
+<div class="card-title" role="heading" aria-level="3">In-Silico Cancer Research</div>
+<div class="card-sub">IPGA 37th Annual Conference · Co-authored with a senior researcher and faculty guide</div>
+<div class="card-body">A research poster, co-authored with a senior researcher and faculty guide, on black seed compounds and cancer targets — computational screening for drug-likeness, done in Python. Presented at the IPGA annual conference.</div>
+<div class="card-tags"><span class="tag">Network Pharmacology</span><span class="tag">SwissADME</span><span class="tag">In-Silico</span><span class="tag">Cancer Research</span></div>
+</div>
+</div>
+</section>
+
+<section id="skills" class="section section-collapsible" style="padding-left:max(32px,5vw);padding-right:max(32px,5vw);" aria-labelledby="skills-h">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 50% at 80% 15%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 20% 85%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Toolkit</p>
+<h2 class="section-title" id="skills-h">What he uses.</h2>
+<p class="section-sub">The tools and languages he uses most. Click to expand.</p>
+<button type="button" class="ext-btn" id="sk-toggle-all" style="margin:-28px 0 16px;">Expand all</button>
+<div class="sk-accordion" id="sk-accordion">
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn open" data-sk="lang" id="sk-btn-lang" aria-expanded="true" aria-controls="sk-lang">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+</span>
+<span class="sk-accordion-label">Languages</span>
+<span class="sk-accordion-count">5<span class="sr-only"> items</span></span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-lang" role="region" aria-labelledby="sk-btn-lang">
+<p class="sk-accordion-desc">Python and Bash are written by hand. PHP and Go are written with AI assistance, then read and tested.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">Python — hands-on</span><span class="sk-tag sk-tag-hi">Bash — hands-on</span><span class="sk-tag">PHP — AI-assisted</span><span class="sk-tag">Go — AI-assisted</span><span class="sk-tag">JavaScript</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="db" id="sk-btn-db" aria-expanded="false" aria-controls="sk-db">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg>
+</span>
+<span class="sk-accordion-label">Databases &amp; Systems</span>
+<span class="sk-accordion-count">4<span class="sr-only"> items</span></span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-db" role="region" aria-labelledby="sk-btn-db" hidden>
+<p class="sk-accordion-desc">MySQL for most projects, Linux as the daily driver, Git for everything. GitHub Actions for CI on public repos.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">MySQL</span><span class="sk-tag sk-tag-hi">Linux</span><span class="sk-tag">Git</span><span class="sk-tag">GitHub Actions</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="sec" id="sk-btn-sec" aria-expanded="false" aria-controls="sk-sec">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+</span>
+<span class="sk-accordion-label">Security</span>
+<span class="sk-accordion-count">6<span class="sr-only"> items</span></span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-sec" role="region" aria-labelledby="sk-btn-sec" hidden>
+<p class="sk-accordion-desc">CTFs for practice; DRXStore for real fixes (auth bypass, file upload). Toolkit: Burp Suite, Nmap, Wireshark, Metasploit.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">Penetration Testing</span><span class="sk-tag sk-tag-hi">Patient Data Security</span><span class="sk-tag">Burp Suite</span><span class="sk-tag">Wireshark</span><span class="sk-tag">Metasploit</span><span class="sk-tag">Nmap</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="ai" id="sk-btn-ai" aria-expanded="false" aria-controls="sk-ai">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg>
+</span>
+<span class="sk-accordion-label">AI-Assisted Work</span>
+<span class="sk-accordion-count">3<span class="sr-only"> items</span></span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-ai" role="region" aria-labelledby="sk-btn-ai" hidden>
+<p class="sk-accordion-desc">AI tools draft PHP and Go; he reviews and tests the output. PharmI was written in Python without AI.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">PHP — AI-drafted</span><span class="sk-tag sk-tag-hi">Go — AI-drafted</span><span class="sk-tag">GitHub Copilot</span></div>
+</div>
+</div>
+<div class="sk-accordion-item">
+<button class="sk-accordion-btn" data-sk="ph" id="sk-btn-ph" aria-expanded="false" aria-controls="sk-ph">
+<span class="sk-accordion-icon">
+<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M9 3H5a2 2 0 0 0-2 2v4m6-6h10a2 2 0 0 1 2 2v4M9 3v18m0 0h10a2 2 0 0 0 2-2V9M9 21H5a2 2 0 0 1-2-2V9m0 0h18"/></svg>
+</span>
+<span class="sk-accordion-label">Pharmacy Sciences</span>
+<span class="sk-accordion-count">4<span class="sr-only"> items</span></span>
+<svg class="sk-accordion-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg>
+</button>
+<div class="sk-accordion-body" id="sk-ph" role="region" aria-labelledby="sk-btn-ph" hidden>
+<p class="sk-accordion-desc">Third-year B.Pharm at AKTU. Infosec came first; the degree adds context on how patient records, trial data, and pharmacy systems work in practice.</p>
+<div class="sk-tags"><span class="sk-tag sk-tag-hi">Pharmacokinetics</span><span class="sk-tag sk-tag-hi">Medicinal Chemistry</span><span class="sk-tag">Pharmacology</span><span class="sk-tag">Quality Assurance</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="badges" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);" aria-labelledby="badges-h">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 45% at 20% 20%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 45% 35% at 85% 80%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Certifications</p>
+<h2 class="section-title" id="badges-h">What he's completed.</h2>
+<p class="section-sub">A short list of finished courses and credentials.</p>
+<div role="list" aria-label="Certifications and badges" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px;">
+<div class="cert-card" role="listitem">
+<a href="https://github.com/psvim/pharmi/blob/70945ecb327e17337e3ba7e3ffddd537a29e176c/1e445da2-776e-4c06-a5bd-bbf6f73caa37.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>ICS-22</a>
+<div class="cert-title" role="heading" aria-level="3">AI Innovation Award — PharmI Presentation</div>
+<div class="cert-meta">2026 · Moga</div>
+<div class="cert-body">1st place, AI Innovation track, for the PharmI drug-solubility prediction model at the ICS-22 cyclodextrin research symposium.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-ICFTLN1XAO.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>TryHackMe</a>
+<div class="cert-title" role="heading" aria-level="3">Hacker Holidays — Byte Lotus</div>
+<div class="cert-meta">Aug 2026</div>
+<div class="cert-body">A holiday CTF on TryHackMe — 14 rooms. Finished all of them.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-7TVZKQ9WUB.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>TryHackMe</a>
+<div class="cert-title" role="heading" aria-level="3">Cyber Security 101</div>
+<div class="cert-meta">Jul 2026</div>
+<div class="cert-body">TryHackMe's foundational security path — networking, cryptography, web basics, defensive concepts.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-SUIGZAAOTB.pdf" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>TryHackMe</a>
+<div class="cert-title" role="heading" aria-level="3">Pre Security</div>
+<div class="cert-meta">Jun 2026</div>
+<div class="cert-body">Networking, Linux basics, web fundamentals. The starting point before diving into actual pentesting.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://www.linkedin.com/learning/certificates/21fef1b075f062b0bbf375134b5941a00c7a06c7f72e7f2d7a9ee257ce7f747e/" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>LinkedIn Learning</a>
+<div class="cert-title" role="heading" aria-level="3">Microsoft Copilot: Prompt Writing</div>
+<div class="cert-meta">May 2026</div>
+<div class="cert-body">Prompt-writing basics for Microsoft Copilot.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://www.linkedin.com/learning/certificates/566ed3545a8707fafdcea2e850f9940d49216f6d9740422c1fc34b3273cb6ef6/" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>LinkedIn Learning</a>
+<div class="cert-title" role="heading" aria-level="3">Practical GitHub Actions</div>
+<div class="cert-meta">May 2026</div>
+<div class="cert-body">CI/CD pipelines, workflow automation, secrets management. Used across his GitHub projects.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://www.skills.google/public_profiles/fee98caa-4166-4be0-86d5-b5f05e95c2fb/badges/23495858" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>Google Cloud</a>
+<div class="cert-title" role="heading" aria-level="3">Generative AI — Skill Badge</div>
+<div class="cert-meta">Apr 2026</div>
+<div class="cert-body">LLM basics, generative model fundamentals, responsible AI. Google Cloud Skills Boost badge.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://simpli-web.app.link/e/hGdQswzsaWb" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>Simplilearn</a>
+<div class="cert-title" role="heading" aria-level="3">Computer Networking</div>
+<div class="cert-meta">2025</div>
+<div class="cert-body">OSI model, TCP/IP, subnetting, routing protocols.</div>
+</div>
+<div class="cert-card" role="listitem">
+<a href="https://simpli-web.app.link/e/XGxxzwSL5Vb" target="_blank" class="cert-issuer" rel="noopener noreferrer"><svg class="cert-issuer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>Simplilearn</a>
+<div class="cert-title" role="heading" aria-level="3">Introduction to Cybersecurity</div>
+<div class="cert-meta">2025</div>
+<div class="cert-body">Security basics — threat vectors, defences, best practices.</div>
+</div>
+</div>
+</section>
+<section id="reach" class="section-collapsible" style="max-width:920px;margin:0 auto;padding:72px max(32px,5vw);" aria-labelledby="reach-h">
+<div class="section-orb" aria-hidden="true" style="background:radial-gradient(ellipse 60% 50% at 50% 10%,rgba(99,102,241,0.059) 0%,transparent 65%),radial-gradient(ellipse 40% 30% at 80% 85%,rgba(129,140,248,0.036) 0%,transparent 60%);"></div>
+<p class="section-label">Contact</p>
+<h2 class="section-title" id="reach-h">Get in touch.</h2>
+<p class="section-sub">Open to internships and collaboration in pentesting, application security, and vulnerability research, especially where it meets life sciences data. Or just a CTF to compare notes on.</p>
+<div class="reach-grid">
+<div class="reach-intro">
+<span class="reach-pill"><span class="collab-dot" aria-hidden="true"></span>Open to internships &amp; collaboration</span>
+<p class="reach-bio">Got a project, a question, or just want to connect — email's the quickest way to reach him. LinkedIn and GitHub work too.</p>
+<div class="reach-actions">
+<button type="button" class="ext-btn primary js-copy-email">Copy email</button>
+<button type="button" class="ext-btn js-save-contact">Save contact</button>
+</div>
+<div class="reach-tags">
+<span class="tag">Security tooling</span><span class="tag">Patient data security</span><span class="tag">Research data security</span><span class="tag">Pentesting</span><span class="tag">CTF collaboration</span><span class="tag">Open source</span>
+</div>
+</div>
+<div class="reach-links">
+<a href="/reach" data-em="hold" class="reach-link reach-link-preferred">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">Email <span class="reach-badge">Preferred</span></span>
+<span class="reach-link-v" data-allow-copy data-em-out>Press and hold to reveal</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+<a href="https://github.com/psvim" target="_blank" rel="noopener noreferrer" class="reach-link">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">GitHub</span>
+<span class="reach-link-v">github.com/psvim</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+<a href="https://linkedin.com/in/psvim" target="_blank" rel="noopener noreferrer" class="reach-link">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43A2.07 2.07 0 1 1 5.34 3.3a2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">LinkedIn</span>
+<span class="reach-link-v">linkedin.com/in/psvim</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+<a href="https://tryhackme.com/p/psvim" target="_blank" rel="noopener noreferrer" class="reach-link">
+<span class="reach-link-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span>
+<span class="reach-link-meta">
+<span class="reach-link-k">TryHackMe</span>
+<span class="reach-link-v">psvim</span>
+</span>
+<svg class="reach-link-go" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg>
+</a>
+</div>
+</div>
+</section>
+</main>
+</div>
+
+<div id="cmdk" role="dialog" inert aria-modal="true" aria-label="Command menu" aria-hidden="true">
+<div class="cmdk-card">
+<input id="cmdk-input" type="text" placeholder="Type a command or search…" autocomplete="off" aria-label="Command">
+<ul id="cmdk-list" role="listbox"></ul>
+<div class="cmdk-foot">↑↓ move · Enter select · Esc close</div>
+</div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div id="ext-modal" role="dialog" inert aria-modal="true" aria-labelledby="ext-title" aria-hidden="true">
+<div class="ext-card">
+<span class="card-label">External site</span>
+<div class="ext-title" id="ext-title">You are leaving psv.im</div>
+<div class="ext-body">This link opens an external website in a new tab. Vineet does not control its content or privacy practices — see this site's <a href="/privacy.html" style="color:inherit;border-bottom:1px solid currentColor;">Privacy Policy</a> for what psv.im itself does.</div>
+<div class="ext-url" id="ext-url"></div>
+<div class="ext-actions">
+<button class="ext-btn" id="ext-cancel" type="button">Cancel</button>
+<button class="ext-btn primary" id="ext-go" type="button">Continue</button>
+</div>
+</div>
+</div>
+<footer>
+<div class="footer-left">
+<strong>Vineet Pratap Singh</strong>
+<span>© 2024–2026 psvim</span>
+<a href="/privacy.html" style="color:var(--ink4);border-bottom:1px solid var(--border2);">Privacy Policy</a>
+<span id="ist-clock" title="Local time in India"></span>
+<button type="button" class="kbd-hint" id="kbd-hint" aria-label="Open command menu">Ctrl K</button>
+</div>
+<div class="footer-links">
+<button type="button" id="info-fab" class="footer-link" aria-label="Site status and tech info" aria-haspopup="dialog" aria-expanded="false" aria-controls="info-panel" title="Site status &amp; tech info">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5.5"/><circle cx="12" cy="7.6" r=".6" fill="currentColor"/></svg>
+<span class="fab-dot" id="fab-dot"></span>
+</button>
+<a href="https://www.skills.google/public_profiles/fee98caa-4166-4be0-86d5-b5f05e95c2fb" target="_blank" class="footer-link" aria-label="Google profile" title="Google profile" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21.35 11.1H12v2.98h5.35c-.23 1.4-1.64 4.1-5.35 4.1-3.22 0-5.85-2.67-5.85-5.96S8.78 6.26 12 6.26c1.83 0 3.06.78 3.76 1.45l2.56-2.47C16.68 3.7 14.55 2.75 12 2.75 6.89 2.75 2.75 6.89 2.75 12S6.89 21.25 12 21.25c5.35 0 8.9-3.76 8.9-9.05 0-.61-.07-1.07-.15-1.1z"/></svg>
+</a>
+<a href="https://github.com/psvim" target="_blank" class="footer-link" aria-label="GitHub" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.42 2.87 8.17 6.84 9.49.5.09.68-.22.68-.48v-1.69c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.52 2.34 1.08 2.91.83.09-.65.35-1.08.63-1.33-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02A9.56 9.56 0 0 1 12 6.8c.85 0 1.71.11 2.51.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg>
+</a>
+<a href="https://linkedin.com/in/psvim" target="_blank" class="footer-link" aria-label="LinkedIn" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43A2.07 2.07 0 1 1 5.34 3.3a2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.55V9h3.57v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45C23.2 24 24 23.23 24 22.27V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+</a>
+<a href="https://tryhackme.com/p/psvim" target="_blank" class="footer-link" aria-label="TryHackMe" rel="noopener noreferrer">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+</a>
+</div>
+</footer>
+<div id="info-panel" role="dialog" inert aria-label="Site status and tech info" aria-hidden="true" tabindex="-1">
+<div class="ip-head">
+<span class="ip-title">Site status</span>
+<button type="button" class="ip-btn" id="ip-refresh" aria-label="Refresh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg></button>
+<button type="button" class="ip-btn" id="ip-close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div id="ip-body"></div>
+<div class="ip-foot">Deploy data: api.github.com · IP &amp; location: api.ip.sb. Requested only when you open this panel. Location is approximate. <a href="/privacy.html" style="color:inherit;border-bottom:1px solid var(--border2);">Privacy Policy</a></div>
+</div>
+<script src="./assets/app.js" defer></script>
+</body></html>

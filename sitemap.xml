@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://psv.im/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <image:image>
+      <image:loc>https://psv.im/assets/images/og-image.png</image:loc>
+      <image:title>Vineet Pratap Singh (psvim), security researcher and B.Pharm student</image:title>
+    </image:image>
+  </url>
+  <url><loc>https://psv.im/res</loc></url>
+  <url><loc>https://psv.im/i/</loc></url>
+  <url><loc>https://psv.im/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
+</urlset>

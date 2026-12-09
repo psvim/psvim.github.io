@@ -1,0 +1,18 @@
+psv.im security policy
+
+Scope
+- In scope: the psv.im website, meaning the static pages, scripts and files served from https://psv.im.
+- Out of scope: other subdomains and third-party services such as Cloudflare, GitHub, TryHackMe and LinkedIn.
+- DRXStore has its own channel: https://github.com/psvim/drxstore/security/advisories
+
+How to report
+- Get the contact email from the Reach page, where it is click-to-reveal: https://psv.im/reach
+- Include the affected URL, steps to reproduce, and the impact you see.
+
+Please
+- Act in good faith: no data destruction, denial of service, social engineering or access to other people's data.
+- Allow reasonable time for a fix before public disclosure.
+
+What to expect
+- This is a personal static site run by one person. There is no bug bounty.
+- Reports are read and answered on a best-effort basis.

@@ -1,0 +1,43 @@
+# Vineet Pratap Singh (psvim)
+
+> Security researcher and third-year B.Pharm student (AKTU Lucknow, India). Works on pentesting, CTFs and vulnerability research, with a focus on life sciences: patient data and pharmaceutical research data. Developer and security maintainer of the open-source DRXStore pharmacy system.
+
+psv.im is a one-page personal site. Its views (Ask, Facts, Work, Skills, Badges, Reach) are all served from https://psv.im/ and summarised below. The site's "Ask" box is a keyword-based FAQ over this same content, not a language model.
+
+## Work
+
+- [DRXStore](https://github.com/psvim/drxstore): open-source pharmacy management system (PHP + MySQL, self-hosted) holding patient records, prescriptions and staff access logs. Vineet has been developer and security maintainer since 2024. He has published GitHub Security Advisories there (highest rated CVSS 8.8, High severity), mainly auth-bypass and file-upload issues, redesigned staff RBAC, and moved the project to GPLv3. The PHP is AI-assisted; finding and fixing the vulnerabilities was done by hand. [Advisories](https://github.com/psvim/drxstore/security/advisories)
+- [TryHackMe](https://tryhackme.com/p/psvim): CTFs across web exploitation, forensics, OSINT and cryptography since 2025. Reported as top 1% globally; ranks change, so check the profile for the current figure. Latest: Hacker Holidays 2026 (14 rooms, all completed, with writeups).
+- PharmI: machine-learning model, written in Python without AI assistance, that predicts drug solubility with cyclodextrins. 1st place, AI Innovation track, ICS-22 symposium (Moga, 2026).
+- Research poster, IPGA 37th Annual Conference (2025): computational screening of black seed compounds against cancer targets (network pharmacology, SwissADME), co-authored with a senior researcher and faculty guide.
+- [Blog](https://bl.psv.im): CTF writeups and security posts.
+- [GitHub](https://github.com/psvim): small open-source security tools for healthcare and pharmacy use cases.
+
+## Skills
+
+- Python and Bash are written by hand. PHP and Go are written with AI assistance, then read and tested. JavaScript also used.
+- Security tooling: Burp Suite, Nmap, Wireshark, Metasploit. Experience comes from CTFs, labs and his own open-source project, not from professional pentest engagements.
+- Systems: MySQL, Linux, Git, GitHub Actions.
+- Pharmacy sciences context: pharmacokinetics, medicinal chemistry, pharmacology, quality assurance.
+
+## Certifications and awards
+
+- 1st place, AI Innovation track, ICS-22 (2026), for PharmI.
+- TryHackMe: Hacker Holidays 2026 (Aug 2026), Cyber Security 101 (Jul 2026), Pre Security (Jun 2026).
+- Google Cloud: Generative AI skill badge (Apr 2026).
+- LinkedIn Learning: Practical GitHub Actions; Microsoft Copilot: Prompt Writing (May 2026).
+- Simplilearn: Computer Networking; Introduction to Cybersecurity (2025).
+
+## Availability and contact
+
+- Open to internships and collaboration in pentesting, application security and vulnerability research, especially where it meets life sciences data.
+- Email: shown on the [Reach page](https://psv.im/reach); it is not published here in plain text to limit scraping
+- [LinkedIn](https://linkedin.com/in/psvim) · [GitHub](https://github.com/psvim) · [TryHackMe](https://tryhackme.com/p/psvim)
+
+## Optional
+
+- [Sitemap](https://psv.im/sitemap.xml)
+- [Privacy policy](https://psv.im/privacy.html)
+- [security.txt](https://psv.im/.well-known/security.txt) and [security policy](https://psv.im/security-policy.txt)
+- [Agentic resource catalog](https://psv.im/.well-known/ai-catalog.json)
+- Usage: indexing and answering questions about this site are welcome; training AI models on it is not permitted (see robots.txt).
