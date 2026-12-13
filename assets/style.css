@@ -8,9 +8,9 @@ img{max-width:100%}
 }
 :root { --bg: #f4f4f8; --bg2: #ffffff; --surface: #ffffff; --border: #e0dfd8; --border2: #d0cfc8; --ink: #111110; --ink2: #2a2a28; --ink3: #62625c; --ink4: #6f6f69; --accent: #0f172a; --accent-fg: #ffffff; --chip-bg: #ffffff; --chip-border: #d8d7d0; --nav-h: 52px; --r: 999px; color-scheme: light }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { --bg: #0a0a09; --bg2: #111110; --surface: #161614; --border: rgba(255,255,255,.11); --border2: rgba(255,255,255,.07); --ink: #f2f2ef; --ink2: #d8d8d4; --ink3: #9a9a92; --ink4: #82827c; --accent: #f2f2ef; --accent-fg: #0a0a09; --chip-bg: #1a1a18; --chip-border: rgba(255,255,255,.16); --accent-glow: rgba(255,255,255,.10); color-scheme: dark }
+  :root:not([data-theme="light"]) { --bg: #0a0a09; --bg2: #111110; --surface: #161614; --border: rgba(255,255,255,.11); --border2: rgba(255,255,255,.07); --ink: #f2f2ef; --ink2: #d8d8d4; --ink3: #9a9a92; --ink4: #82827c; --accent: #f2f2ef; --accent-fg: #0a0a09; --chip-bg: #242420; --chip-border: rgba(255,255,255,.2); --accent-glow: rgba(255,255,255,.10); color-scheme: dark }
 }
-:root[data-theme="dark"] { --bg: #0a0a09; --bg2: #111110; --surface: #161614; --border: rgba(255,255,255,.11); --border2: rgba(255,255,255,.07); --ink: #f2f2ef; --ink2: #d8d8d4; --ink3: #9a9a92; --ink4: #82827c; --accent: #f2f2ef; --accent-fg: #0a0a09; --chip-bg: #1a1a18; --chip-border: rgba(255,255,255,.16); --accent-glow: rgba(255,255,255,.10); color-scheme: dark }
+:root[data-theme="dark"] { --bg: #0a0a09; --bg2: #111110; --surface: #161614; --border: rgba(255,255,255,.11); --border2: rgba(255,255,255,.07); --ink: #f2f2ef; --ink2: #d8d8d4; --ink3: #9a9a92; --ink4: #82827c; --accent: #f2f2ef; --accent-fg: #0a0a09; --chip-bg: #242420; --chip-border: rgba(255,255,255,.2); --accent-glow: rgba(255,255,255,.10); color-scheme: dark }
 [data-theme="dark"] .nav-cta, :root:not([data-theme="light"]) .nav-cta { background: var(--accent) !important; color: #0a0a09 !important; box-shadow: 0 0 18px var(--accent-glow, transparent) }
 [data-theme="dark"] .nav-logo-mark, :root:not([data-theme="light"]) .nav-logo-mark { background: var(--accent); color: #0a0a09; box-shadow: 0 0 12px var(--accent-glow, transparent) }
 [data-theme="dark"] .card, :root:not([data-theme="light"]) .card { border-color: rgba(255,255,255,.09); background: #111110 }
@@ -248,7 +248,7 @@ main > #ask > #hero { width: 100%; min-width: 0 }
 .msg-chips .chip { white-space: normal }
 .chat-dock { flex-shrink: 0; border-top: 1px solid var(--border); background: var(--surface); padding-top: 10px }
 .chat-box { width: 100%; padding: 0 14px 14px; display: flex; align-items: center; gap: 10px }
-.chat-box input { flex: 1; border: 1px solid var(--border); background: var(--bg); font-family: "DM Sans", system-ui, sans-serif; font-size: 15px; color: var(--ink); outline: none; padding: 12px 18px; min-width: 0; border-radius: var(--r); transition: border-color .15s, box-shadow .15s }
+.chat-box input { flex: 1; border: 1px solid var(--border); background: var(--bg); font-family: "DM Sans", system-ui, sans-serif; font-size: 15px; color: var(--ink); outline: none; padding: 17px 18px; min-width: 0; border-radius: var(--r); transition: border-color .15s, box-shadow .15s }
 .chat-box input::placeholder { color: var(--ink4) }
 .chat-send { width: 44px; height: 44px; flex-shrink: 0; background: var(--ink); color: var(--accent-fg); border: none; border-radius: 14px; display: flex; align-items: center; justify-content: center; cursor: pointer; transition: opacity .15s, transform .1s }
 .chat-send:hover { opacity: .8 }
@@ -305,9 +305,9 @@ main > #ask > #hero { width: 100%; min-width: 0 }
 .card-sub { font-size: 12px; color: var(--ink3) }
 .card-body { font-size: 13px; color: var(--ink3); line-height: 1.6; flex: 1 }
 .card-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px }
-.tag { font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); color: var(--ink3) }
+.tag { font-size: 11px; font-weight: 500; padding: 3px 9px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); color: var(--ink3) }
 .sk-tags { display: flex; flex-wrap: wrap; gap: 6px }
-.sk-tag { padding: 3px 9px; border-radius: 8px; background: var(--bg); border: 1px solid var(--border); font-size: 11px; font-weight: 500; color: var(--ink3) }
+.sk-tag { padding: 3px 9px; border-radius: 8px; background: var(--surface); border: 1px solid var(--border); font-size: 11px; font-weight: 500; color: var(--ink3) }
 @media (max-width: 900px) {
   .nav-links { display: none }
   .nav-ham { display: flex; flex-direction: column; align-items: center; justify-content: center }
@@ -602,16 +602,16 @@ footer{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
 }
 .chat-dock{padding-top:6px}
 .chat-box{padding:0 12px 8px;gap:8px}
-.chat-box input{padding:8px 16px;font-size:14px}
-.chat-send{width:36px;height:36px;border-radius:12px}
+.chat-box input{padding:14px 16px;font-size:14px}
+.chat-send{width:42px;height:42px;border-radius:12px}
 .chat-send svg{width:16px;height:16px}
-.chat-sound-toggle{width:36px;height:36px;border-radius:12px}
+.chat-sound-toggle{width:42px;height:42px;border-radius:12px}
 .chat-shell:not(.started) .chat-box{padding:0}
 @media (max-width:600px){
   .chat-box{padding:0 10px 6px}
-  .chat-box input{font-size:14px;padding:8px 14px}
-  .chat-send{width:34px;height:34px}
-  .chat-sound-toggle{width:34px;height:34px}
+  .chat-box input{font-size:14px;padding:14px 14px}
+  .chat-send{width:40px;height:40px}
+  .chat-sound-toggle{width:40px;height:40px}
 }
 /* Keep the composer the same width before and after the chat starts, on every
    screen size from tablet up — it used to be capped at 480px pre-start and
@@ -626,8 +626,8 @@ footer{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
   .chat-dock{padding-top:4px}
   .chat-box{padding:0 10px 2px;gap:6px}
   .chat-shell:not(.started) .chat-box{padding:0}
-  .chat-box input{padding:5px 14px;font-size:14px;line-height:1.3}
-  .chat-send,.chat-sound-toggle{width:30px;height:30px;border-radius:10px}
+  .chat-box input{padding:12px 14px;font-size:14px;line-height:1.3}
+  .chat-send,.chat-sound-toggle{width:38px;height:38px;border-radius:10px}
   .chat-send svg,.chat-sound-toggle svg{width:14px;height:14px}
 }
 /* Ask view, tablet/desktop: open layout instead of a boxed card */
