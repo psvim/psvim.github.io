@@ -22,11 +22,11 @@ img{max-width:100%}
 *:focus { outline: none }
 *:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
 .chat-box input:focus-visible, #cmdk-input:focus-visible, #info-panel:focus-visible { outline: none }
-.chat-box input:focus { border-color: var(--ink3); box-shadow: 0 0 0 3px rgba(99,102,241,.18) }
+.chat-box input:focus { border-color: rgba(98,98,92,.45); box-shadow: 0 0 0 3px rgba(99,102,241,.18) }
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .chat-box input:focus { box-shadow: 0 0 0 3px rgba(255,255,255,.12) }
+  :root:not([data-theme="light"]) .chat-box input:focus { border-color: rgba(154,154,146,.45); box-shadow: 0 0 0 3px rgba(255,255,255,.12) }
 }
-[data-theme="dark"] .chat-box input:focus { box-shadow: 0 0 0 3px rgba(255,255,255,.12) }
+[data-theme="dark"] .chat-box input:focus { border-color: rgba(154,154,146,.45); box-shadow: 0 0 0 3px rgba(255,255,255,.12) }
 html { scroll-behavior: smooth }
 body { font-family: "DM Sans", system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: hidden; min-height: 100dvh; display: flex; flex-direction: column; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 200 }
@@ -544,7 +544,7 @@ body > #content-area, #content-area > main, .section-collapsible { min-width: 0;
   #info-panel { bottom: calc(var(--footer-h) + 8px) }
 }
 #work .card,#badges .cert-card,#reach .reach-intro,#reach .reach-link,#skills .sk-accordion{border-radius:20px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
-#work .card:hover,#badges .cert-card:hover,#reach .reach-link:hover{border-color:var(--ink3)}
+#work .card:hover,#badges .cert-card:hover,#reach .reach-link:hover{border-color:rgba(98,98,92,.4)}
 #skills .sk-accordion-icon{width:34px;height:34px;border-radius:12px;align-items:center;justify-content:center;background:var(--bg);border:1px solid var(--border);color:var(--ink2)}
 #skills .sk-accordion-btn.open .sk-accordion-icon{color:var(--ink)}
 #reach .reach-link-preferred .reach-link-icon {background:var(--bg);color:var(--ink);border:1px solid var(--border)}
