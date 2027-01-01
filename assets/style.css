@@ -879,7 +879,7 @@ body footer #info-fab .fab-dot{top:50%;right:6px;transform:translateY(-50%)}
 #mob-menu .mob-install[hidden]{display:none!important}
 #mob-backdrop{background:rgba(0,0,0,.25)}
 body footer,body:has(#ask[style*="display: none"]) footer{flex-direction:column;align-items:stretch;padding:0 0 max(0px,env(safe-area-inset-bottom,0px))}
-body footer .footer-left{padding:10px 16px;justify-content:space-between;width:100%;border-bottom:1px solid var(--line)}
+body footer .footer-left{padding:10px 16px;justify-content:center;text-align:center;width:100%;border-bottom:1px solid var(--line)}
 body footer .footer-links{width:100%;border-left:0;display:grid;grid-template-columns:repeat(5,1fr)}
 body footer a.footer-link,body footer #info-fab{justify-content:center;padding:12px 4px;min-height:44px;font-size:12px}
 }
