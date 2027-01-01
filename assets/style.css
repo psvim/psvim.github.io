@@ -644,6 +644,9 @@ footer{padding-top:4px;padding-bottom:max(4px,env(safe-area-inset-bottom,0px))}
 .cert-issuer { display: inline-flex; align-items: center; gap: 5px; font-size: 10px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 3px 9px; border-radius: 20px; border: 1px solid var(--border); color: var(--ink4); background: var(--bg); width: fit-content; text-decoration: none; cursor: pointer; transition: color .15s, border-color .15s, background .15s }
 .cert-issuer-icon { width: 11px; height: 11px; flex-shrink: 0 }
 a.cert-issuer:hover { color: var(--ink); border-color: var(--ink3); background: var(--border) }
+@media (hover: none) {
+  a.cert-issuer:hover { color: var(--ink4); border-color: var(--border); background: none }
+}
 .cert-title { font-size: 14.5px; font-weight: 700; color: var(--ink); line-height: 1.3 }
 .cert-meta { font-size: 11.5px; color: var(--ink4) }
 .cert-body { font-size: 12.5px; color: var(--ink3); line-height: 1.6; flex: 1 }
@@ -694,7 +697,7 @@ html,#nav,body::before{background:var(--bg2)}
 .ask-intro-title{font-size:clamp(34px,6vw,68px);line-height:1.05;max-width:18ch}
 .ask-intro-desc{font-size:16px;max-width:52ch}
 .ask-intro .chat-dock{max-width:620px}
-.chat-box input{border-radius:6px;border-color:var(--ink);background:var(--bg2)}
+.chat-box input{border-radius:6px;border-color:var(--border);background:var(--bg2)}
 .chip,.ai-sug,.ext-btn,.chat-sound-toggle,.msg-bubble{border-radius:6px}
 @media (min-width:601px){.section-collapsible{padding-left:40px!important;padding-right:40px!important}}
 @media (max-width:600px){
@@ -711,6 +714,13 @@ body::after,#ask .section-orb,#ask::before,#ask::after{display:none}
 .section-sub{border-bottom:0;padding-bottom:0;margin-bottom:32px}
 .facts-table,#skills .sk-accordion{border-top:1px solid var(--line)}
 #work .card{border-top-width:1px}
+/* --- stop cards "moving"/lifting on tap: only apply hover lift on true hover-capable pointers --- */
+@media (hover: none) {
+  .card:hover,#work .card:hover,#badges .cert-card:hover,.cert-card:hover,.cert-card:focus,.cert-card:focus-within{
+    transform:none!important;box-shadow:none!important;border-color:var(--line)!important;background:var(--bg2)!important;
+  }
+  [data-theme="dark"] .card:hover,:root:not([data-theme="light"]) .card:hover{box-shadow:none!important}
+}
 .chat-shell:not(.started),.chat-shell:not(.started) .chat-head{background:transparent}
 #ist-clock,#kbd-hint{display:none}
 body footer,body:has(#ask[style*="display: none"]) footer{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:16px;box-sizing:border-box;background:var(--bg2);border-top:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none;padding:10px max(32px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(32px,env(safe-area-inset-left,0px))}
@@ -937,8 +947,7 @@ body footer .footer-links > :last-child{border-right:0!important}
 #mob-menu .mob-link svg{display:none!important}
 #mob-menu .mob-link.active{box-shadow:inset 0 -2px 0 var(--ink)}
 #mob-menu .mob-link.active span:not(.mob-link-num){text-decoration:none}
-#mob-menu .mob-link:nth-last-child(1):nth-child(odd),#mob-menu .mob-link[href="/reach"]:last-of-type{grid-column:1/-1}
-#mob-menu a[href="/reach"]{grid-column:1/-1;background:var(--ink)!important;color:var(--bg2)!important;justify-content:center}
+#mob-menu .mob-install:not([hidden]):nth-last-child(1):nth-child(odd){grid-column:1/-1}
 #mob-menu a[href="/reach"] .mob-link-num{color:inherit;opacity:.6}
 .section-sub{margin-bottom:14px;padding-bottom:14px}
 .section-title{margin-bottom:8px}
@@ -951,7 +960,6 @@ body footer .footer-links > :last-child{border-right:0!important}
 }
 @media (max-width:720px){
 #mob-menu{background-color:var(--bg2)!important;background-image:linear-gradient(var(--line),var(--line))!important}
-#mob-menu a[href="https://psv.im/res"]{grid-column:1/-1}
 }
 @media (max-width:720px){
 body footer .footer-links{overflow-x:auto!important;overflow-y:hidden;touch-action:pan-x;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;
