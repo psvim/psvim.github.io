@@ -714,13 +714,16 @@ body::after,#ask .section-orb,#ask::before,#ask::after{display:none}
 .section-sub{border-bottom:0;padding-bottom:0;margin-bottom:32px}
 .facts-table,#skills .sk-accordion{border-top:1px solid var(--line)}
 #work .card{border-top-width:1px}
-/* --- stop cards "moving"/lifting on tap: only apply hover lift on true hover-capable pointers --- */
-@media (hover: none) {
-  .card:hover,#work .card:hover,#badges .cert-card:hover,.cert-card:hover,.cert-card:focus,.cert-card:focus-within{
-    transform:none!important;box-shadow:none!important;border-color:var(--line)!important;background:var(--bg2)!important;
-  }
-  [data-theme="dark"] .card:hover,:root:not([data-theme="light"]) .card:hover{box-shadow:none!important}
+/* --- stop cards "moving"/lifting on tap/click, on any device --- */
+.card,#work .card,#badges .cert-card,.cert-card{transition:none!important}
+.card:hover,.card:active,.card:focus,.card:focus-within,
+#work .card:hover,#work .card:active,#work .card:focus,#work .card:focus-within,
+#badges .cert-card:hover,#badges .cert-card:active,
+.cert-card:hover,.cert-card:active,.cert-card:focus,.cert-card:focus-within{
+  transform:none!important;box-shadow:none!important;border-color:var(--line)!important;background:var(--bg2)!important;
 }
+[data-theme="dark"] .card:hover,[data-theme="dark"] .card:active,
+:root:not([data-theme="light"]) .card:hover,:root:not([data-theme="light"]) .card:active{box-shadow:none!important}
 .chat-shell:not(.started),.chat-shell:not(.started) .chat-head{background:transparent}
 #ist-clock,#kbd-hint{display:none}
 body footer,body:has(#ask[style*="display: none"]) footer{display:flex;flex-wrap:nowrap;align-items:center;justify-content:space-between;gap:16px;box-sizing:border-box;background:var(--bg2);border-top:1px solid var(--line);backdrop-filter:none;-webkit-backdrop-filter:none;padding:10px max(32px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(32px,env(safe-area-inset-left,0px))}
@@ -983,9 +986,10 @@ body footer a.footer-link,body footer #info-fab{background:transparent!important
 #work .card-title,#badges .cert-title{font-family:"DM Sans",system-ui,sans-serif!important;font-weight:600;font-size:16.5px;line-height:1.35;letter-spacing:-.01em;-webkit-font-smoothing:antialiased}
 #work .card-label,#badges .cert-meta{letter-spacing:.06em}
 #work .card-body,#badges .cert-body{font-size:13.5px;line-height:1.65}
-/* mobile menu: current page = solid black bar on the left only */
+/* mobile menu: current page = bold text, no left bar */
 #mob-menu .mob-link,#mob-menu .mob-link span{text-decoration:none!important}
 #mob-menu .mob-link{font-family:"DM Sans",system-ui,sans-serif!important;font-weight:500}
-#mob-menu .mob-link.active{font-weight:600;background:var(--bg2)!important;box-shadow:inset 3px 0 0 var(--ink)!important}
-#mob-menu .mob-link.active,#mob-menu .mob-link{font-weight:500!important}
+#mob-menu .mob-link.active{background:var(--bg2)!important;box-shadow:none!important}
+#mob-menu .mob-link{font-weight:500!important}
+#mob-menu .mob-link.active{font-weight:700!important}
 .nav-links a.active,#nav a.active{font-weight:400!important}
