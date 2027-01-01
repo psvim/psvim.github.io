@@ -749,7 +749,7 @@ body footer .footer-links{gap:3px}
 body footer a.footer-link,body footer #info-fab{font-size:10px}
 }
 body footer .footer-left strong{font-size:13px;font-weight:500;color:var(--ink2)}
-@media (max-width:720px){body footer .footer-left{justify-content:flex-start;gap:6px}}
+@media (max-width:720px){body footer .footer-left{justify-content:center;text-align:center;gap:6px}}
 h1,h2,h3,.section-title,.ask-intro-title,.card-title,.cert-title{text-wrap:balance}
 p,.card-body,.cert-body,.fact-v,.reach-bio{text-wrap:pretty}
 .section-title,.ask-intro-title{letter-spacing:-.015em}
